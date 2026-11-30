@@ -1,9 +1,9 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-11-30T03:51:54.319555+07:00",
+  "generated_at_vietnam": "2026-11-30T09:39:25.384990+07:00",
   "summary": {
-    "discovered_match_pages": 9,
-    "metadata_pages_read": 9,
+    "discovered_match_pages": 6,
+    "metadata_pages_read": 6,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
@@ -11,157 +11,106 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv222.live/truc-tiep/calcio-como-vs-juventus-fc-luc-0245-ngay-30-11-2026-9gklzi1e0g5sm7x",
-      "https://colatv222.live/truc-tiep/real-sociedad-vs-sevilla-fc-luc-0300-ngay-30-11-2026-ndqmliwvd3xirkv",
-      "https://colatv222.live/truc-tiep/olympique-lyonnais-vs-as-monaco-luc-0245-ngay-30-11-2026-ezk96i3ryv1i1kn",
-      "https://colatv222.live/truc-tiep/liban-vs-trung-quoc-luc-0200-ngay-30-11-2026-oj7x6szpg6du47g",
-      "https://colatv222.live/truc-tiep/clb-nec-nijmegen-vs-twente-luc-0200-ngay-30-11-2026-ndkz6i3ygxwcxq3",
-      "https://colatv222.live/truc-tiep/cleveland-cavaliers-vs-miami-heat-luc-0330-ngay-30-11-2026-zrknxs5y3z6awql",
-      "https://colatv222.live/truc-tiep/porto-vs-sporting-luc-0330-ngay-30-11-2026-jr7owip9dvpfgq0",
-      "https://colatv222.live/truc-tiep/memphis-grizzlies-vs-los-angeles-lakers-luc-0400-ngay-30-11-2026-l6kersm23j0hvq5",
-      "https://colatv222.live/truc-tiep/san-antonio-spurs-vs-doi-bong-ro-boston-celtics-luc-0400-ngay-30-11-2026-xvkjvszwveyh8k9"
+      "https://colatv222.live/truc-tiep/chivas-guadalajara-vs-pachuca-luc-0800-ngay-30-11-2026-ezk96ijn4n3h1kn",
+      "https://colatv222.live/truc-tiep/golden-state-warriors-vs-los-angeles-clippers-luc-0830-ngay-30-11-2026-9gkl6s6xpglfmkx",
+      "https://colatv222.live/truc-tiep/sacramento-kings-vs-minnesota-timberwolves-luc-0900-ngay-30-11-2026-ndkzysnp65zfx73",
+      "https://colatv222.live/truc-tiep/cruz-azul-vs-club-leon-luc-1000-ngay-30-11-2026-j374oi41p19ugqo",
+      "https://colatv222.live/truc-tiep/thanh-dao-vs-psms-medan-luc-1530-ngay-30-11-2026-zrkn6i4jgpnuwql",
+      "https://colatv222.live/truc-tiep/thitsar-arman-fc-vs-yadanarbon-luc-1600-ngay-30-11-2026-ezk96i34rojc1kn"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv222.live/truc-tiep/calcio-como-vs-juventus-fc-luc-0245-ngay-30-11-2026-9gklzi1e0g5sm7x": {
-      "match_url": "https://colatv222.live/truc-tiep/calcio-como-vs-juventus-fc-luc-0245-ngay-30-11-2026-9gklzi1e0g5sm7x",
-      "name": "Calcio Como vs Juventus Fc",
-      "home_name": "Calcio Como",
-      "away_name": "Juventus Fc",
+    "https://colatv222.live/truc-tiep/chivas-guadalajara-vs-pachuca-luc-0800-ngay-30-11-2026-ezk96ijn4n3h1kn": {
+      "match_url": "https://colatv222.live/truc-tiep/chivas-guadalajara-vs-pachuca-luc-0800-ngay-30-11-2026-ezk96ijn4n3h1kn",
+      "name": "Chivas Guadalajara vs Pachuca",
+      "home_name": "Chivas Guadalajara",
+      "away_name": "Pachuca",
       "date": "30/11/2026",
-      "time": "02:45",
+      "time": "08:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/5f7059f40965e5a2cc00987e6bac2f32.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/dc0e43b95c6676c54415bac168472aa4.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/872867a492989e6a9a0785cfd0a40680.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/cff411edceeeb7c1677d9db65ce47164.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/real-sociedad-vs-sevilla-fc-luc-0300-ngay-30-11-2026-ndqmliwvd3xirkv": {
-      "match_url": "https://colatv222.live/truc-tiep/real-sociedad-vs-sevilla-fc-luc-0300-ngay-30-11-2026-ndqmliwvd3xirkv",
-      "name": "Real Sociedad vs Sevilla Fc",
-      "home_name": "Real Sociedad",
-      "away_name": "Sevilla Fc",
+    "https://colatv222.live/truc-tiep/golden-state-warriors-vs-los-angeles-clippers-luc-0830-ngay-30-11-2026-9gkl6s6xpglfmkx": {
+      "match_url": "https://colatv222.live/truc-tiep/golden-state-warriors-vs-los-angeles-clippers-luc-0830-ngay-30-11-2026-9gkl6s6xpglfmkx",
+      "name": "Golden State Warriors vs Los Angeles Clippers",
+      "home_name": "Golden State Warriors",
+      "away_name": "Los Angeles Clippers",
       "date": "30/11/2026",
-      "time": "03:00",
+      "time": "08:30",
       "league": "",
-      "home_logo": "https://colatv222.live/assets/images/logo.png",
-      "away_logo": "https://colatv222.live/assets/images/icon_facebook.png",
+      "home_logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
+      "away_logo": "https://img.cltvap.cc/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/olympique-lyonnais-vs-as-monaco-luc-0245-ngay-30-11-2026-ezk96i3ryv1i1kn": {
-      "match_url": "https://colatv222.live/truc-tiep/olympique-lyonnais-vs-as-monaco-luc-0245-ngay-30-11-2026-ezk96i3ryv1i1kn",
-      "name": "Olympique Lyonnais vs As Monaco",
-      "home_name": "Olympique Lyonnais",
-      "away_name": "As Monaco",
+    "https://colatv222.live/truc-tiep/sacramento-kings-vs-minnesota-timberwolves-luc-0900-ngay-30-11-2026-ndkzysnp65zfx73": {
+      "match_url": "https://colatv222.live/truc-tiep/sacramento-kings-vs-minnesota-timberwolves-luc-0900-ngay-30-11-2026-ndkzysnp65zfx73",
+      "name": "Sacramento Kings vs Minnesota Timberwolves",
+      "home_name": "Sacramento Kings",
+      "away_name": "Minnesota Timberwolves",
       "date": "30/11/2026",
-      "time": "02:45",
+      "time": "09:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/92fb3cf79ea2ba919b94b04668e13491.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/693af0d277fe3179594695614dce8666.png!w80",
+      "home_logo": "https://img.cltvap.cc/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png!w80",
+      "away_logo": "https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/liban-vs-trung-quoc-luc-0200-ngay-30-11-2026-oj7x6szpg6du47g": {
-      "match_url": "https://colatv222.live/truc-tiep/liban-vs-trung-quoc-luc-0200-ngay-30-11-2026-oj7x6szpg6du47g",
-      "name": "Liban vs Trung Quoc",
-      "home_name": "Liban",
-      "away_name": "Trung Quoc",
+    "https://colatv222.live/truc-tiep/cruz-azul-vs-club-leon-luc-1000-ngay-30-11-2026-j374oi41p19ugqo": {
+      "match_url": "https://colatv222.live/truc-tiep/cruz-azul-vs-club-leon-luc-1000-ngay-30-11-2026-j374oi41p19ugqo",
+      "name": "Cruz Azul vs Club Leon",
+      "home_name": "Cruz Azul",
+      "away_name": "Club Leon",
       "date": "30/11/2026",
-      "time": "02:00",
+      "time": "10:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/01fbdbd570011d3ff9420955163f2cbf.jpg!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/0a4ae4dca6f2751b6e0c664bb2606f80.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/2addd50487c8f61276d5fff8714f6a5c.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/4695f653aca6ac49ff2baa4a961fa67b.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/clb-nec-nijmegen-vs-twente-luc-0200-ngay-30-11-2026-ndkz6i3ygxwcxq3": {
-      "match_url": "https://colatv222.live/truc-tiep/clb-nec-nijmegen-vs-twente-luc-0200-ngay-30-11-2026-ndkz6i3ygxwcxq3",
-      "name": "Clb Nec Nijmegen vs Twente",
-      "home_name": "Clb Nec Nijmegen",
-      "away_name": "Twente",
+    "https://colatv222.live/truc-tiep/thanh-dao-vs-psms-medan-luc-1530-ngay-30-11-2026-zrkn6i4jgpnuwql": {
+      "match_url": "https://colatv222.live/truc-tiep/thanh-dao-vs-psms-medan-luc-1530-ngay-30-11-2026-zrkn6i4jgpnuwql",
+      "name": "Thanh Dao vs Psms Medan",
+      "home_name": "Thanh Dao",
+      "away_name": "Psms Medan",
       "date": "30/11/2026",
-      "time": "02:00",
+      "time": "15:30",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/d22de494a1ff648e90892c249c5aed12.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/7a2d0c79dd5d8589167c88684ac55aca.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/ad10831b954a4bb4563dee1ecc91e1bb.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/f3606d5c43855f0a2f5ae2c32f207b0d.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/cleveland-cavaliers-vs-miami-heat-luc-0330-ngay-30-11-2026-zrknxs5y3z6awql": {
-      "match_url": "https://colatv222.live/truc-tiep/cleveland-cavaliers-vs-miami-heat-luc-0330-ngay-30-11-2026-zrknxs5y3z6awql",
-      "name": "Cleveland Cavaliers vs Miami Heat",
-      "home_name": "Cleveland Cavaliers",
-      "away_name": "Miami Heat",
+    "https://colatv222.live/truc-tiep/thitsar-arman-fc-vs-yadanarbon-luc-1600-ngay-30-11-2026-ezk96i34rojc1kn": {
+      "match_url": "https://colatv222.live/truc-tiep/thitsar-arman-fc-vs-yadanarbon-luc-1600-ngay-30-11-2026-ezk96i34rojc1kn",
+      "name": "Thitsar Arman Fc vs Yadanarbon",
+      "home_name": "Thitsar Arman Fc",
+      "away_name": "Yadanarbon",
       "date": "30/11/2026",
-      "time": "03:30",
+      "time": "16:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/porto-vs-sporting-luc-0330-ngay-30-11-2026-jr7owip9dvpfgq0": {
-      "match_url": "https://colatv222.live/truc-tiep/porto-vs-sporting-luc-0330-ngay-30-11-2026-jr7owip9dvpfgq0",
-      "name": "Porto vs Sporting",
-      "home_name": "Porto",
-      "away_name": "Sporting",
-      "date": "30/11/2026",
-      "time": "03:30",
-      "league": "",
-      "home_logo": "https://colatv222.live/assets/images/logo.png",
-      "away_logo": "https://colatv222.live/assets/images/icon_facebook.png",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/memphis-grizzlies-vs-los-angeles-lakers-luc-0400-ngay-30-11-2026-l6kersm23j0hvq5": {
-      "match_url": "https://colatv222.live/truc-tiep/memphis-grizzlies-vs-los-angeles-lakers-luc-0400-ngay-30-11-2026-l6kersm23j0hvq5",
-      "name": "Memphis Grizzlies vs Los Angeles Lakers",
-      "home_name": "Memphis Grizzlies",
-      "away_name": "Los Angeles Lakers",
-      "date": "30/11/2026",
-      "time": "04:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/5150102b33043405b63b2e7c72759fa8.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/san-antonio-spurs-vs-doi-bong-ro-boston-celtics-luc-0400-ngay-30-11-2026-xvkjvszwveyh8k9": {
-      "match_url": "https://colatv222.live/truc-tiep/san-antonio-spurs-vs-doi-bong-ro-boston-celtics-luc-0400-ngay-30-11-2026-xvkjvszwveyh8k9",
-      "name": "San Antonio Spurs vs Doi Bong Ro Boston Celtics",
-      "home_name": "San Antonio Spurs",
-      "away_name": "Doi Bong Ro Boston Celtics",
-      "date": "30/11/2026",
-      "time": "04:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/5305d1a7b721b5bef418041eff53ba82.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/620580ad384044d097de6cc7c3a3cc45.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/d1bba4fe3e0e715cf55d89f74aa65bd2.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
