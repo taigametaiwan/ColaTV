@@ -1,174 +1,19 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-03T01:10:44.607683+07:00",
+  "generated_at_vietnam": "2026-12-04T17:13:37.741060+07:00",
   "summary": {
-    "discovered_match_pages": 9,
-    "metadata_pages_read": 9,
+    "discovered_match_pages": 0,
+    "metadata_pages_read": 0,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [
-      "https://colatv222.live/truc-tiep/real-sociedad-vs-real-madrid-cf-luc-0100-ngay-03-12-2026-ndkz6i30r66ixq3",
-      "https://colatv222.live/truc-tiep/ceuta-vs-cadiz-cf-luc-0030-ngay-03-12-2026-o07dnin6dmdfmkn",
-      "https://colatv222.live/truc-tiep/bayer-04-leverkusen-vs-rb-leipzig-luc-0000-ngay-03-12-2026-xvkjoi29nolh879",
-      "https://colatv222.live/truc-tiep/clb-kaiserslautern-vs-sc-freiburg-luc-0000-ngay-03-12-2026-j374oi413e1bgqo",
-      "https://colatv222.live/truc-tiep/manchester-city-vs-clb-leeds-united-luc-0230-ngay-03-12-2026-jek33i8rwo5h9ko",
-      "https://colatv222.live/truc-tiep/liverpool-vs-sunderland-luc-0230-ngay-03-12-2026-8lk2dirpl19tz73",
-      "https://colatv222.live/truc-tiep/clb-hull-city-vs-nottingham-forest-luc-0230-ngay-03-12-2026-edq09il1z05seqx",
-      "https://colatv222.live/truc-tiep/chelsea-vs-crystal-palace-luc-0230-ngay-03-12-2026-vmqy9iv95p1hgk9",
-      "https://colatv222.live/truc-tiep/vfl-bochum-vs-fc-augsburg-luc-0245-ngay-03-12-2026-g6763ipvrwdto7r"
-    ],
+    "match_urls": [],
     "errors": {}
   },
-  "matches": {
-    "https://colatv222.live/truc-tiep/real-sociedad-vs-real-madrid-cf-luc-0100-ngay-03-12-2026-ndkz6i30r66ixq3": {
-      "match_url": "https://colatv222.live/truc-tiep/real-sociedad-vs-real-madrid-cf-luc-0100-ngay-03-12-2026-ndkz6i30r66ixq3",
-      "name": "Real Sociedad vs Real Madrid Cf",
-      "home_name": "Real Sociedad",
-      "away_name": "Real Madrid Cf",
-      "date": "03/12/2026",
-      "time": "01:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/579db6e95905545973035e6eab8df2cd.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/7dacaa934fe4be00f23c1e209b5ef947.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/ceuta-vs-cadiz-cf-luc-0030-ngay-03-12-2026-o07dnin6dmdfmkn": {
-      "match_url": "https://colatv222.live/truc-tiep/ceuta-vs-cadiz-cf-luc-0030-ngay-03-12-2026-o07dnin6dmdfmkn",
-      "name": "Ceuta vs Cadiz Cf",
-      "home_name": "Ceuta",
-      "away_name": "Cadiz Cf",
-      "date": "03/12/2026",
-      "time": "00:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/cb76c8ffac95e7e5429aca574aab5deb.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/13ad117ddb310052841244f0d1ed3c1e.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/bayer-04-leverkusen-vs-rb-leipzig-luc-0000-ngay-03-12-2026-xvkjoi29nolh879": {
-      "match_url": "https://colatv222.live/truc-tiep/bayer-04-leverkusen-vs-rb-leipzig-luc-0000-ngay-03-12-2026-xvkjoi29nolh879",
-      "name": "Bayer 04 Leverkusen vs Rb Leipzig",
-      "home_name": "Bayer 04 Leverkusen",
-      "away_name": "Rb Leipzig",
-      "date": "03/12/2026",
-      "time": "00:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/d3205f3ddca07dc01c822ea0de24a0e7.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/26a59fe5653a96ba72f4f1e4e08b6d4b.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/clb-kaiserslautern-vs-sc-freiburg-luc-0000-ngay-03-12-2026-j374oi413e1bgqo": {
-      "match_url": "https://colatv222.live/truc-tiep/clb-kaiserslautern-vs-sc-freiburg-luc-0000-ngay-03-12-2026-j374oi413e1bgqo",
-      "name": "Clb Kaiserslautern vs Sc Freiburg",
-      "home_name": "Clb Kaiserslautern",
-      "away_name": "Sc Freiburg",
-      "date": "03/12/2026",
-      "time": "00:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/6544eff3f60d98faf65649c8bf1c81eb.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/6508946c9a5fe22a8784b905b25e8c79.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/manchester-city-vs-clb-leeds-united-luc-0230-ngay-03-12-2026-jek33i8rwo5h9ko": {
-      "match_url": "https://colatv222.live/truc-tiep/manchester-city-vs-clb-leeds-united-luc-0230-ngay-03-12-2026-jek33i8rwo5h9ko",
-      "name": "Manchester City vs Clb Leeds United",
-      "home_name": "Manchester City",
-      "away_name": "Clb Leeds United",
-      "date": "03/12/2026",
-      "time": "02:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/c4a6528a2ee147b99c9885ef24385a4e.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/1d7680c902207ad6cc3a40bc5125bdf5.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/liverpool-vs-sunderland-luc-0230-ngay-03-12-2026-8lk2dirpl19tz73": {
-      "match_url": "https://colatv222.live/truc-tiep/liverpool-vs-sunderland-luc-0230-ngay-03-12-2026-8lk2dirpl19tz73",
-      "name": "Liverpool vs Sunderland",
-      "home_name": "Liverpool",
-      "away_name": "Sunderland",
-      "date": "03/12/2026",
-      "time": "02:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/957bdc50c307e2a9b526b34b3792da1a.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/clb-hull-city-vs-nottingham-forest-luc-0230-ngay-03-12-2026-edq09il1z05seqx": {
-      "match_url": "https://colatv222.live/truc-tiep/clb-hull-city-vs-nottingham-forest-luc-0230-ngay-03-12-2026-edq09il1z05seqx",
-      "name": "Clb Hull City vs Nottingham Forest",
-      "home_name": "Clb Hull City",
-      "away_name": "Nottingham Forest",
-      "date": "03/12/2026",
-      "time": "02:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/262691204102d2200797f0ac34efb316.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/62572999d107f777efa4aeb907443527.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/chelsea-vs-crystal-palace-luc-0230-ngay-03-12-2026-vmqy9iv95p1hgk9": {
-      "match_url": "https://colatv222.live/truc-tiep/chelsea-vs-crystal-palace-luc-0230-ngay-03-12-2026-vmqy9iv95p1hgk9",
-      "name": "Chelsea vs Crystal Palace",
-      "home_name": "Chelsea",
-      "away_name": "Crystal Palace",
-      "date": "03/12/2026",
-      "time": "02:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/b365ad0e85e2b1bcbf63f7a0f2f70a79.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/42396d18444156e640c37476c2b41b93.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/vfl-bochum-vs-fc-augsburg-luc-0245-ngay-03-12-2026-g6763ipvrwdto7r": {
-      "match_url": "https://colatv222.live/truc-tiep/vfl-bochum-vs-fc-augsburg-luc-0245-ngay-03-12-2026-g6763ipvrwdto7r",
-      "name": "Vfl Bochum vs Fc Augsburg",
-      "home_name": "Vfl Bochum",
-      "away_name": "Fc Augsburg",
-      "date": "03/12/2026",
-      "time": "02:45",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/51e1cbc15a7ae90e176b1c1dfb096928.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/db4411a3c4ce1d0f092f5b9d1df08664.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    }
-  },
+  "matches": {},
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
