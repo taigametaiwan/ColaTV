@@ -1,6 +1,6 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-07T07:07:34.069906+07:00",
+  "generated_at_vietnam": "2026-12-07T14:58:46.650630+07:00",
   "summary": {
     "discovered_match_pages": 6,
     "metadata_pages_read": 6,
@@ -11,106 +11,106 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv222.live/truc-tiep/vancouver-whitecaps-vs-san-jose-earthquakes-luc-0640-ngay-07-12-2026-ndkz6i28x8zaxq3",
-      "https://colatv222.live/truc-tiep/medellin-independiente-vs-atletico-nacional-luc-0630-ngay-07-12-2026-9gklzi5yongbm7x",
-      "https://colatv222.live/truc-tiep/utah-jazz-vs-milwaukee-bucks-luc-0500-ngay-07-12-2026-g676jsl1p5diokr",
-      "https://colatv222.live/truc-tiep/new-york-knicks-vs-washington-wizards-luc-0600-ngay-07-12-2026-ndqmrs3r9w4frkv",
-      "https://colatv222.live/truc-tiep/alajuelense-vs-cartagines-luc-0700-ngay-07-12-2026-edq09i2ppe9ceqx",
-      "https://colatv222.live/truc-tiep/minnesota-timberwolves-vs-los-angeles-clippers-luc-0700-ngay-07-12-2026-6975lsnorg4cgk2"
+      "https://colatv222.live/truc-tiep/cilegon-united-vs-barito-putera-luc-1530-ngay-07-12-2026-ndqmliw1n6zhrkv",
+      "https://colatv222.live/truc-tiep/thanh-dao-vs-sumsel-united-luc-1530-ngay-07-12-2026-vmqy9iv29xragk9",
+      "https://colatv222.live/truc-tiep/fc-dagon-star-vs-chinland-luc-1600-ngay-07-12-2026-oj7x9ixojypf47g",
+      "https://colatv222.live/truc-tiep/yangon-city-vs-ispe-fc-luc-1600-ngay-07-12-2026-vmqy9iv29r1agk9",
+      "https://colatv222.live/truc-tiep/lg-sakers-vs-seoul-knights-luc-1700-ngay-07-12-2026-527rjswd49ds4ke",
+      "https://colatv222.live/truc-tiep/gil-vicente-u23-vs-leixoes-u23-luc-1800-ngay-07-12-2026-jek33i8zgn8a9ko"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv222.live/truc-tiep/vancouver-whitecaps-vs-san-jose-earthquakes-luc-0640-ngay-07-12-2026-ndkz6i28x8zaxq3": {
-      "match_url": "https://colatv222.live/truc-tiep/vancouver-whitecaps-vs-san-jose-earthquakes-luc-0640-ngay-07-12-2026-ndkz6i28x8zaxq3",
-      "name": "Vancouver Whitecaps vs San Jose Earthquakes",
-      "home_name": "Vancouver Whitecaps",
-      "away_name": "San Jose Earthquakes",
+    "https://colatv222.live/truc-tiep/cilegon-united-vs-barito-putera-luc-1530-ngay-07-12-2026-ndqmliw1n6zhrkv": {
+      "match_url": "https://colatv222.live/truc-tiep/cilegon-united-vs-barito-putera-luc-1530-ngay-07-12-2026-ndqmliw1n6zhrkv",
+      "name": "Cilegon United vs Barito Putera",
+      "home_name": "Cilegon United",
+      "away_name": "Barito Putera",
       "date": "07/12/2026",
-      "time": "06:40",
+      "time": "15:30",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/527dcdb6260004a2c8f61fae9345f133.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/7079d708b4e391c0c26b20da7b2fb32c.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/2eb5db8b5b2ae29e26ad2b4fc567a43d.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/631d7950b866054f174c8d7389418f3b.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/medellin-independiente-vs-atletico-nacional-luc-0630-ngay-07-12-2026-9gklzi5yongbm7x": {
-      "match_url": "https://colatv222.live/truc-tiep/medellin-independiente-vs-atletico-nacional-luc-0630-ngay-07-12-2026-9gklzi5yongbm7x",
-      "name": "Medellin Independiente vs Atletico Nacional",
-      "home_name": "Medellin Independiente",
-      "away_name": "Atletico Nacional",
+    "https://colatv222.live/truc-tiep/thanh-dao-vs-sumsel-united-luc-1530-ngay-07-12-2026-vmqy9iv29xragk9": {
+      "match_url": "https://colatv222.live/truc-tiep/thanh-dao-vs-sumsel-united-luc-1530-ngay-07-12-2026-vmqy9iv29xragk9",
+      "name": "Thanh Dao vs Sumsel United",
+      "home_name": "Thanh Dao",
+      "away_name": "Sumsel United",
       "date": "07/12/2026",
-      "time": "06:30",
+      "time": "15:30",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/6eef3985d6a6d69a6e5374e27b13b35f.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/4ee24366d09a9239bb2c4207a5008111.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/ad10831b954a4bb4563dee1ecc91e1bb.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/5272a437f88484ca47cecce5fb3b8c02.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/utah-jazz-vs-milwaukee-bucks-luc-0500-ngay-07-12-2026-g676jsl1p5diokr": {
-      "match_url": "https://colatv222.live/truc-tiep/utah-jazz-vs-milwaukee-bucks-luc-0500-ngay-07-12-2026-g676jsl1p5diokr",
-      "name": "Utah Jazz vs Milwaukee Bucks",
-      "home_name": "Utah Jazz",
-      "away_name": "Milwaukee Bucks",
+    "https://colatv222.live/truc-tiep/fc-dagon-star-vs-chinland-luc-1600-ngay-07-12-2026-oj7x9ixojypf47g": {
+      "match_url": "https://colatv222.live/truc-tiep/fc-dagon-star-vs-chinland-luc-1600-ngay-07-12-2026-oj7x9ixojypf47g",
+      "name": "Fc Dagon Star vs Chinland",
+      "home_name": "Fc Dagon Star",
+      "away_name": "Chinland",
       "date": "07/12/2026",
-      "time": "05:00",
+      "time": "16:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/6fcaab610a987b2cabcbbc43d70a795f.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/108fd6ee8b2f5e7bf84c2163b2517c2d.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv222.live/truc-tiep/yangon-city-vs-ispe-fc-luc-1600-ngay-07-12-2026-vmqy9iv29r1agk9": {
+      "match_url": "https://colatv222.live/truc-tiep/yangon-city-vs-ispe-fc-luc-1600-ngay-07-12-2026-vmqy9iv29r1agk9",
+      "name": "Yangon City vs Ispe Fc",
+      "home_name": "Yangon City",
+      "away_name": "Ispe Fc",
+      "date": "07/12/2026",
+      "time": "16:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/e3aa1e866aaf5bc2f114c62941731b52.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/47751f681935a504ad45c35e813c6baf.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv222.live/truc-tiep/lg-sakers-vs-seoul-knights-luc-1700-ngay-07-12-2026-527rjswd49ds4ke": {
+      "match_url": "https://colatv222.live/truc-tiep/lg-sakers-vs-seoul-knights-luc-1700-ngay-07-12-2026-527rjswd49ds4ke",
+      "name": "Lg Sakers vs Seoul Knights",
+      "home_name": "Lg Sakers",
+      "away_name": "Seoul Knights",
+      "date": "07/12/2026",
+      "time": "17:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/basketball/team/b3a61f88692a8a3836f3b93ba65b98da.png!w80",
+      "away_logo": "https://img.cltvap.cc/basketball/team/2ff3c6a0bc1b8b688fb0b8fa15c34b0a.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv222.live/truc-tiep/gil-vicente-u23-vs-leixoes-u23-luc-1800-ngay-07-12-2026-jek33i8zgn8a9ko": {
+      "match_url": "https://colatv222.live/truc-tiep/gil-vicente-u23-vs-leixoes-u23-luc-1800-ngay-07-12-2026-jek33i8zgn8a9ko",
+      "name": "Gil Vicente U23 vs Leixoes U23",
+      "home_name": "Gil Vicente U23",
+      "away_name": "Leixoes U23",
+      "date": "07/12/2026",
+      "time": "18:00",
       "league": "",
       "home_logo": "https://colatv222.live/assets/images/logo.png",
       "away_logo": "https://colatv222.live/assets/images/icon_facebook.png",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/new-york-knicks-vs-washington-wizards-luc-0600-ngay-07-12-2026-ndqmrs3r9w4frkv": {
-      "match_url": "https://colatv222.live/truc-tiep/new-york-knicks-vs-washington-wizards-luc-0600-ngay-07-12-2026-ndqmrs3r9w4frkv",
-      "name": "New York Knicks vs Washington Wizards",
-      "home_name": "New York Knicks",
-      "away_name": "Washington Wizards",
-      "date": "07/12/2026",
-      "time": "06:00",
-      "league": "",
-      "home_logo": "https://colatv222.live/assets/images/logo.png",
-      "away_logo": "https://colatv222.live/assets/images/icon_facebook.png",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/alajuelense-vs-cartagines-luc-0700-ngay-07-12-2026-edq09i2ppe9ceqx": {
-      "match_url": "https://colatv222.live/truc-tiep/alajuelense-vs-cartagines-luc-0700-ngay-07-12-2026-edq09i2ppe9ceqx",
-      "name": "Alajuelense vs Cartagines",
-      "home_name": "Alajuelense",
-      "away_name": "Cartagines",
-      "date": "07/12/2026",
-      "time": "07:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv222.live/truc-tiep/minnesota-timberwolves-vs-los-angeles-clippers-luc-0700-ngay-07-12-2026-6975lsnorg4cgk2": {
-      "match_url": "https://colatv222.live/truc-tiep/minnesota-timberwolves-vs-los-angeles-clippers-luc-0700-ngay-07-12-2026-6975lsnorg4cgk2",
-      "name": "Minnesota Timberwolves vs Los Angeles Clippers",
-      "home_name": "Minnesota Timberwolves",
-      "away_name": "Los Angeles Clippers",
-      "date": "07/12/2026",
-      "time": "07:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/848b21021b2a1db7bde95ea52a1e021b.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
