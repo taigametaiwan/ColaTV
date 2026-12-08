@@ -1,9 +1,9 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-08T14:36:52.432068+07:00",
+  "generated_at_vietnam": "2026-12-09T02:47:14.933956+07:00",
   "summary": {
-    "discovered_match_pages": 6,
-    "metadata_pages_read": 6,
+    "discovered_match_pages": 12,
+    "metadata_pages_read": 12,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
@@ -11,106 +11,208 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv222.live/truc-tiep/balikpapan-vs-persis-solo-luc-1530-ngay-08-12-2026-g6763i5goj2io7r",
-      "https://colatv222.live/truc-tiep/psm-makassar-vs-clb-persik-kediri-luc-1530-ngay-08-12-2026-63kv9igyn9xhx7e",
-      "https://colatv222.live/truc-tiep/cau-lac-bo-the-thao-baku-vs-clb-zaqatala-luc-1700-ngay-08-12-2026-oj7x9ixo53dt47g",
-      "https://colatv222.live/truc-tiep/anyang-kgc-vs-mobis-phoebus-luc-1700-ngay-08-12-2026-ezk90sp2x14a1kn",
-      "https://colatv222.live/truc-tiep/dempo-vs-rajasthan-club-luc-1730-ngay-08-12-2026-xvkjoi29mz9f879",
-      "https://colatv222.live/truc-tiep/u23-vs-farense-u23-luc-1800-ngay-08-12-2026-xvkjoi84zrmb879"
+      "https://colatv333.live/truc-tiep/fc-barcelona-vs-manchester-city-luc-0300-ngay-09-12-2026-m2q15izjl4dae76",
+      "https://colatv333.live/truc-tiep/manchester-united-vs-rb-leipzig-luc-0300-ngay-09-12-2026-vrqwni4xpg0a4qn",
+      "https://colatv333.live/truc-tiep/aston-villa-vs-paris-saint-germain-luc-0300-ngay-09-12-2026-o07dni5x9g3bmkn",
+      "https://colatv333.live/truc-tiep/fc-bayern-mnchen-vs-slavia-prague-luc-0300-ngay-09-12-2026-ndkz6i3e465bxq3",
+      "https://colatv333.live/truc-tiep/ssc-napoli-vs-club-brugge-luc-0300-ngay-09-12-2026-g6763i51j6obo7r",
+      "https://colatv333.live/truc-tiep/al-ahli-sc-vs-clb-al-ahli-luc-0115-ngay-09-12-2026-j374oi025w5tgqo",
+      "https://colatv333.live/truc-tiep/aek-athens-fc-vs-galatasaray-luc-0300-ngay-09-12-2026-8lk2dirjmn8fz73",
+      "https://colatv333.live/truc-tiep/west-ham-united-vs-clb-middlesbrough-luc-0300-ngay-09-12-2026-527r3i4zvv5u47e",
+      "https://colatv333.live/truc-tiep/al-ittihad-alexandria-vs-enppi-luc-0100-ngay-09-12-2026-jek33i8z0roi9ko",
+      "https://colatv333.live/truc-tiep/real-madrid-nu-vs-madrid-c-nu-luc-0100-ngay-09-12-2026-34kgmiojzdmfeko",
+      "https://colatv333.live/truc-tiep/ceramica-cleopatra-vs-arab-contractors-luc-0110-ngay-09-12-2026-o07dni5l9p1bmkn",
+      "https://colatv333.live/truc-tiep/as-roma-vs-sporting-luc-0300-ngay-09-12-2026-69759igo905hgk2"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv222.live/truc-tiep/balikpapan-vs-persis-solo-luc-1530-ngay-08-12-2026-g6763i5goj2io7r": {
-      "match_url": "https://colatv222.live/truc-tiep/balikpapan-vs-persis-solo-luc-1530-ngay-08-12-2026-g6763i5goj2io7r",
-      "name": "Balikpapan vs Persis Solo",
-      "home_name": "Balikpapan",
-      "away_name": "Persis Solo",
-      "date": "08/12/2026",
-      "time": "15:30",
+    "https://colatv333.live/truc-tiep/fc-barcelona-vs-manchester-city-luc-0300-ngay-09-12-2026-m2q15izjl4dae76": {
+      "match_url": "https://colatv333.live/truc-tiep/fc-barcelona-vs-manchester-city-luc-0300-ngay-09-12-2026-m2q15izjl4dae76",
+      "name": "Fc Barcelona vs Manchester City",
+      "home_name": "Fc Barcelona",
+      "away_name": "Manchester City",
+      "date": "09/12/2026",
+      "time": "03:00",
       "league": "",
-      "home_logo": "https://colatv222.live/assets/images/logo.png",
-      "away_logo": "https://colatv222.live/assets/images/icon_facebook.png",
+      "home_logo": "https://colatv333.live/assets/images/logo.png",
+      "away_logo": "https://colatv333.live/assets/images/icon_facebook.png",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/psm-makassar-vs-clb-persik-kediri-luc-1530-ngay-08-12-2026-63kv9igyn9xhx7e": {
-      "match_url": "https://colatv222.live/truc-tiep/psm-makassar-vs-clb-persik-kediri-luc-1530-ngay-08-12-2026-63kv9igyn9xhx7e",
-      "name": "Psm Makassar vs Clb Persik Kediri",
-      "home_name": "Psm Makassar",
-      "away_name": "Clb Persik Kediri",
-      "date": "08/12/2026",
-      "time": "15:30",
+    "https://colatv333.live/truc-tiep/manchester-united-vs-rb-leipzig-luc-0300-ngay-09-12-2026-vrqwni4xpg0a4qn": {
+      "match_url": "https://colatv333.live/truc-tiep/manchester-united-vs-rb-leipzig-luc-0300-ngay-09-12-2026-vrqwni4xpg0a4qn",
+      "name": "Manchester United vs Rb Leipzig",
+      "home_name": "Manchester United",
+      "away_name": "Rb Leipzig",
+      "date": "09/12/2026",
+      "time": "03:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/0d74d0d263697b29a9ad3bfc78a6cc46.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/c80d70c62b8f67dd121a1be0d574bfd5.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/d39ce586fd7278342dde33b3090b3f75.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/26a59fe5653a96ba72f4f1e4e08b6d4b.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/cau-lac-bo-the-thao-baku-vs-clb-zaqatala-luc-1700-ngay-08-12-2026-oj7x9ixo53dt47g": {
-      "match_url": "https://colatv222.live/truc-tiep/cau-lac-bo-the-thao-baku-vs-clb-zaqatala-luc-1700-ngay-08-12-2026-oj7x9ixo53dt47g",
-      "name": "Cau Lac Bo The Thao Baku vs Clb Zaqatala",
-      "home_name": "Cau Lac Bo The Thao Baku",
-      "away_name": "Clb Zaqatala",
-      "date": "08/12/2026",
-      "time": "17:00",
+    "https://colatv333.live/truc-tiep/aston-villa-vs-paris-saint-germain-luc-0300-ngay-09-12-2026-o07dni5x9g3bmkn": {
+      "match_url": "https://colatv333.live/truc-tiep/aston-villa-vs-paris-saint-germain-luc-0300-ngay-09-12-2026-o07dni5x9g3bmkn",
+      "name": "Aston Villa vs Paris Saint Germain",
+      "home_name": "Aston Villa",
+      "away_name": "Paris Saint Germain",
+      "date": "09/12/2026",
+      "time": "03:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/afd11580da1ff691b68dcb564d9d10e5.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/62df271d4693324655e258e10b20b913.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/3b720f181ce9993f9422d276acf7b292.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/anyang-kgc-vs-mobis-phoebus-luc-1700-ngay-08-12-2026-ezk90sp2x14a1kn": {
-      "match_url": "https://colatv222.live/truc-tiep/anyang-kgc-vs-mobis-phoebus-luc-1700-ngay-08-12-2026-ezk90sp2x14a1kn",
-      "name": "Anyang Kgc vs Mobis Phoebus",
-      "home_name": "Anyang Kgc",
-      "away_name": "Mobis Phoebus",
-      "date": "08/12/2026",
-      "time": "17:00",
+    "https://colatv333.live/truc-tiep/fc-bayern-mnchen-vs-slavia-prague-luc-0300-ngay-09-12-2026-ndkz6i3e465bxq3": {
+      "match_url": "https://colatv333.live/truc-tiep/fc-bayern-mnchen-vs-slavia-prague-luc-0300-ngay-09-12-2026-ndkz6i3e465bxq3",
+      "name": "Fc Bayern Mnchen vs Slavia Prague",
+      "home_name": "Fc Bayern Mnchen",
+      "away_name": "Slavia Prague",
+      "date": "09/12/2026",
+      "time": "03:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/8e93da8386dc5b378446762993400ca7.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/ef19a84a6745fe57aa786873d2b18e8a.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/2080ede2c5d09638a7188913c81075ef.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/dempo-vs-rajasthan-club-luc-1730-ngay-08-12-2026-xvkjoi29mz9f879": {
-      "match_url": "https://colatv222.live/truc-tiep/dempo-vs-rajasthan-club-luc-1730-ngay-08-12-2026-xvkjoi29mz9f879",
-      "name": "Dempo vs Rajasthan Club",
-      "home_name": "Dempo",
-      "away_name": "Rajasthan Club",
-      "date": "08/12/2026",
-      "time": "17:30",
+    "https://colatv333.live/truc-tiep/ssc-napoli-vs-club-brugge-luc-0300-ngay-09-12-2026-g6763i51j6obo7r": {
+      "match_url": "https://colatv333.live/truc-tiep/ssc-napoli-vs-club-brugge-luc-0300-ngay-09-12-2026-g6763i51j6obo7r",
+      "name": "Ssc Napoli vs Club Brugge",
+      "home_name": "Ssc Napoli",
+      "away_name": "Club Brugge",
+      "date": "09/12/2026",
+      "time": "03:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/23184d4df8fb45f4e0de26ce3a2a99c4.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/19ec1494454de9b2f61bdf76bdaf5838.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/37ed13d27edccd30e053167962c02b3a.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/2e9f652d28ec91e0b66c0b714bff8d78.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv222.live/truc-tiep/u23-vs-farense-u23-luc-1800-ngay-08-12-2026-xvkjoi84zrmb879": {
-      "match_url": "https://colatv222.live/truc-tiep/u23-vs-farense-u23-luc-1800-ngay-08-12-2026-xvkjoi84zrmb879",
-      "name": "U23 vs Farense U23",
-      "home_name": "U23",
-      "away_name": "Farense U23",
-      "date": "08/12/2026",
-      "time": "18:00",
+    "https://colatv333.live/truc-tiep/al-ahli-sc-vs-clb-al-ahli-luc-0115-ngay-09-12-2026-j374oi025w5tgqo": {
+      "match_url": "https://colatv333.live/truc-tiep/al-ahli-sc-vs-clb-al-ahli-luc-0115-ngay-09-12-2026-j374oi025w5tgqo",
+      "name": "Al Ahli Sc vs Clb Al Ahli",
+      "home_name": "Al Ahli Sc",
+      "away_name": "Clb Al Ahli",
+      "date": "09/12/2026",
+      "time": "01:15",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/d467c3d2a3caf4983596d48e7aa30903.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/edc92b9e77bc242d84f4d1332d09d311.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv333.live/truc-tiep/aek-athens-fc-vs-galatasaray-luc-0300-ngay-09-12-2026-8lk2dirjmn8fz73": {
+      "match_url": "https://colatv333.live/truc-tiep/aek-athens-fc-vs-galatasaray-luc-0300-ngay-09-12-2026-8lk2dirjmn8fz73",
+      "name": "Aek Athens Fc vs Galatasaray",
+      "home_name": "Aek Athens Fc",
+      "away_name": "Galatasaray",
+      "date": "09/12/2026",
+      "time": "03:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/12dcc69bef67aa2a93107e940ee89144.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/c25f0689a67120aa381d434bbc896050.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv333.live/truc-tiep/west-ham-united-vs-clb-middlesbrough-luc-0300-ngay-09-12-2026-527r3i4zvv5u47e": {
+      "match_url": "https://colatv333.live/truc-tiep/west-ham-united-vs-clb-middlesbrough-luc-0300-ngay-09-12-2026-527r3i4zvv5u47e",
+      "name": "West Ham United vs Clb Middlesbrough",
+      "home_name": "West Ham United",
+      "away_name": "Clb Middlesbrough",
+      "date": "09/12/2026",
+      "time": "03:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/d71ebda5c7fbca9093a1c2978c46f619.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/f08f87259dc2abc1449b67081e8b7f83.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv333.live/truc-tiep/al-ittihad-alexandria-vs-enppi-luc-0100-ngay-09-12-2026-jek33i8z0roi9ko": {
+      "match_url": "https://colatv333.live/truc-tiep/al-ittihad-alexandria-vs-enppi-luc-0100-ngay-09-12-2026-jek33i8z0roi9ko",
+      "name": "Al Ittihad Alexandria vs Enppi",
+      "home_name": "Al Ittihad Alexandria",
+      "away_name": "Enppi",
+      "date": "09/12/2026",
+      "time": "01:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/56484f26eac26f8e279ea2172c48632d.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv333.live/truc-tiep/real-madrid-nu-vs-madrid-c-nu-luc-0100-ngay-09-12-2026-34kgmiojzdmfeko": {
+      "match_url": "https://colatv333.live/truc-tiep/real-madrid-nu-vs-madrid-c-nu-luc-0100-ngay-09-12-2026-34kgmiojzdmfeko",
+      "name": "Real Madrid Nu vs Madrid C Nu",
+      "home_name": "Real Madrid Nu",
+      "away_name": "Madrid C Nu",
+      "date": "09/12/2026",
+      "time": "01:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/be7fe57ffae201d4d8e1f8a8bf33232f.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/77feb0d077e3ed74b9cdcc398e9f5568.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv333.live/truc-tiep/ceramica-cleopatra-vs-arab-contractors-luc-0110-ngay-09-12-2026-o07dni5l9p1bmkn": {
+      "match_url": "https://colatv333.live/truc-tiep/ceramica-cleopatra-vs-arab-contractors-luc-0110-ngay-09-12-2026-o07dni5l9p1bmkn",
+      "name": "Ceramica Cleopatra vs Arab Contractors",
+      "home_name": "Ceramica Cleopatra",
+      "away_name": "Arab Contractors",
+      "date": "09/12/2026",
+      "time": "01:10",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/8dee40fb1b26ee38a0d8e8a8333f89a8.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/d2ba8945533ebbda0bcccf6cf21a4bd4.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv333.live/truc-tiep/as-roma-vs-sporting-luc-0300-ngay-09-12-2026-69759igo905hgk2": {
+      "match_url": "https://colatv333.live/truc-tiep/as-roma-vs-sporting-luc-0300-ngay-09-12-2026-69759igo905hgk2",
+      "name": "As Roma vs Sporting",
+      "home_name": "As Roma",
+      "away_name": "Sporting",
+      "date": "09/12/2026",
+      "time": "03:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/6a5153c73922a32013b9bc6cfbc20b26.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
