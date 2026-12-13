@@ -1,123 +1,19 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-13T08:31:30.591254+07:00",
+  "generated_at_vietnam": "2026-12-13T21:59:17.596505+07:00",
   "summary": {
-    "discovered_match_pages": 6,
-    "metadata_pages_read": 6,
+    "discovered_match_pages": 0,
+    "metadata_pages_read": 0,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [
-      "https://colatv333.live/truc-tiep/clb-new-england-revolution-vs-charlotte-fc-luc-0640-ngay-13-12-2026-m2q15i8e1gmae76",
-      "https://colatv333.live/truc-tiep/philadelphia-76ers-vs-orlando-magic-luc-0730-ngay-13-12-2026-jek3psd4gx1u9qo",
-      "https://colatv333.live/truc-tiep/monterrey-nu-vs-chivas-guadalajara-nu-luc-0800-ngay-13-12-2026-vrqwni0od59t4qn",
-      "https://colatv333.live/truc-tiep/cleveland-cavaliers-vs-golden-state-warriors-luc-0800-ngay-13-12-2026-o07dzsmrvyvsmkn",
-      "https://colatv333.live/truc-tiep/miami-heat-vs-new-york-knicks-luc-0830-ngay-13-12-2026-vrqw9s9d319a47n",
-      "https://colatv333.live/truc-tiep/phoenix-suns-vs-minnesota-timberwolves-luc-0900-ngay-13-12-2026-ndqmrs3e842arkv"
-    ],
+    "match_urls": [],
     "errors": {}
   },
-  "matches": {
-    "https://colatv333.live/truc-tiep/clb-new-england-revolution-vs-charlotte-fc-luc-0640-ngay-13-12-2026-m2q15i8e1gmae76": {
-      "match_url": "https://colatv333.live/truc-tiep/clb-new-england-revolution-vs-charlotte-fc-luc-0640-ngay-13-12-2026-m2q15i8e1gmae76",
-      "name": "Clb New England Revolution vs Charlotte Fc",
-      "home_name": "Clb New England Revolution",
-      "away_name": "Charlotte Fc",
-      "date": "13/12/2026",
-      "time": "06:40",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/f1b7c49790e05778f194ed436515b240.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/5c01731e3c513a3797c85b95c436e0d9.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv333.live/truc-tiep/philadelphia-76ers-vs-orlando-magic-luc-0730-ngay-13-12-2026-jek3psd4gx1u9qo": {
-      "match_url": "https://colatv333.live/truc-tiep/philadelphia-76ers-vs-orlando-magic-luc-0730-ngay-13-12-2026-jek3psd4gx1u9qo",
-      "name": "Philadelphia 76Ers vs Orlando Magic",
-      "home_name": "Philadelphia 76Ers",
-      "away_name": "Orlando Magic",
-      "date": "13/12/2026",
-      "time": "07:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv333.live/truc-tiep/monterrey-nu-vs-chivas-guadalajara-nu-luc-0800-ngay-13-12-2026-vrqwni0od59t4qn": {
-      "match_url": "https://colatv333.live/truc-tiep/monterrey-nu-vs-chivas-guadalajara-nu-luc-0800-ngay-13-12-2026-vrqwni0od59t4qn",
-      "name": "Monterrey Nu vs Chivas Guadalajara Nu",
-      "home_name": "Monterrey Nu",
-      "away_name": "Chivas Guadalajara Nu",
-      "date": "13/12/2026",
-      "time": "08:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/c32ddb0be3a23ceca9a2ccfb599438eb.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/1b3145c36b91e56bd3e1329351ad2258.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv333.live/truc-tiep/cleveland-cavaliers-vs-golden-state-warriors-luc-0800-ngay-13-12-2026-o07dzsmrvyvsmkn": {
-      "match_url": "https://colatv333.live/truc-tiep/cleveland-cavaliers-vs-golden-state-warriors-luc-0800-ngay-13-12-2026-o07dzsmrvyvsmkn",
-      "name": "Cleveland Cavaliers vs Golden State Warriors",
-      "home_name": "Cleveland Cavaliers",
-      "away_name": "Golden State Warriors",
-      "date": "13/12/2026",
-      "time": "08:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv333.live/truc-tiep/miami-heat-vs-new-york-knicks-luc-0830-ngay-13-12-2026-vrqw9s9d319a47n": {
-      "match_url": "https://colatv333.live/truc-tiep/miami-heat-vs-new-york-knicks-luc-0830-ngay-13-12-2026-vrqw9s9d319a47n",
-      "name": "Miami Heat vs New York Knicks",
-      "home_name": "Miami Heat",
-      "away_name": "New York Knicks",
-      "date": "13/12/2026",
-      "time": "08:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv333.live/truc-tiep/phoenix-suns-vs-minnesota-timberwolves-luc-0900-ngay-13-12-2026-ndqmrs3e842arkv": {
-      "match_url": "https://colatv333.live/truc-tiep/phoenix-suns-vs-minnesota-timberwolves-luc-0900-ngay-13-12-2026-ndqmrs3e842arkv",
-      "name": "Phoenix Suns vs Minnesota Timberwolves",
-      "home_name": "Phoenix Suns",
-      "away_name": "Minnesota Timberwolves",
-      "date": "13/12/2026",
-      "time": "09:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    }
-  },
+  "matches": {},
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
