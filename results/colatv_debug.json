@@ -1,123 +1,19 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-15T06:24:42.761318+07:00",
+  "generated_at_vietnam": "2026-12-16T00:00:26.725834+07:00",
   "summary": {
-    "discovered_match_pages": 6,
-    "metadata_pages_read": 6,
+    "discovered_match_pages": 0,
+    "metadata_pages_read": 0,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [
-      "https://colatv333.live/truc-tiep/u-catolica-vs-everton-luc-0600-ngay-15-12-2026-l6kegirxmelbv75",
-      "https://colatv333.live/truc-tiep/orlando-magic-vs-philadelphia-76ers-luc-0700-ngay-15-12-2026-jr7o9s3g1xetg70",
-      "https://colatv333.live/truc-tiep/doi-bong-ro-boston-celtics-vs-washington-wizards-luc-0730-ngay-15-12-2026-9gkl6s6xr0lcmkx",
-      "https://colatv333.live/truc-tiep/memphis-grizzlies-vs-golden-state-warriors-luc-0800-ngay-15-12-2026-wv784sx4mpjsoqr",
-      "https://colatv333.live/truc-tiep/club-america-nu-vs-unam-pumas-nu-luc-0800-ngay-15-12-2026-o07dnindrpvamkn",
-      "https://colatv333.live/truc-tiep/houston-rockets-vs-new-york-knicks-luc-0830-ngay-15-12-2026-edq0esdrom0fekx"
-    ],
+    "match_urls": [],
     "errors": {}
   },
-  "matches": {
-    "https://colatv333.live/truc-tiep/u-catolica-vs-everton-luc-0600-ngay-15-12-2026-l6kegirxmelbv75": {
-      "match_url": "https://colatv333.live/truc-tiep/u-catolica-vs-everton-luc-0600-ngay-15-12-2026-l6kegirxmelbv75",
-      "name": "U Catolica vs Everton",
-      "home_name": "U Catolica",
-      "away_name": "Everton",
-      "date": "15/12/2026",
-      "time": "06:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/d2c51e33f6e7a7a3eed10d03fdb9ffb8.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/a15d3c8133c8468043cc3ba9ad2dd4e9.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv333.live/truc-tiep/orlando-magic-vs-philadelphia-76ers-luc-0700-ngay-15-12-2026-jr7o9s3g1xetg70": {
-      "match_url": "https://colatv333.live/truc-tiep/orlando-magic-vs-philadelphia-76ers-luc-0700-ngay-15-12-2026-jr7o9s3g1xetg70",
-      "name": "Orlando Magic vs Philadelphia 76Ers",
-      "home_name": "Orlando Magic",
-      "away_name": "Philadelphia 76Ers",
-      "date": "15/12/2026",
-      "time": "07:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv333.live/truc-tiep/doi-bong-ro-boston-celtics-vs-washington-wizards-luc-0730-ngay-15-12-2026-9gkl6s6xr0lcmkx": {
-      "match_url": "https://colatv333.live/truc-tiep/doi-bong-ro-boston-celtics-vs-washington-wizards-luc-0730-ngay-15-12-2026-9gkl6s6xr0lcmkx",
-      "name": "Doi Bong Ro Boston Celtics vs Washington Wizards",
-      "home_name": "Doi Bong Ro Boston Celtics",
-      "away_name": "Washington Wizards",
-      "date": "15/12/2026",
-      "time": "07:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/ac18ecfecac3af349477383866cf8ef5.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv333.live/truc-tiep/memphis-grizzlies-vs-golden-state-warriors-luc-0800-ngay-15-12-2026-wv784sx4mpjsoqr": {
-      "match_url": "https://colatv333.live/truc-tiep/memphis-grizzlies-vs-golden-state-warriors-luc-0800-ngay-15-12-2026-wv784sx4mpjsoqr",
-      "name": "Memphis Grizzlies vs Golden State Warriors",
-      "home_name": "Memphis Grizzlies",
-      "away_name": "Golden State Warriors",
-      "date": "15/12/2026",
-      "time": "08:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/5150102b33043405b63b2e7c72759fa8.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv333.live/truc-tiep/club-america-nu-vs-unam-pumas-nu-luc-0800-ngay-15-12-2026-o07dnindrpvamkn": {
-      "match_url": "https://colatv333.live/truc-tiep/club-america-nu-vs-unam-pumas-nu-luc-0800-ngay-15-12-2026-o07dnindrpvamkn",
-      "name": "Club America Nu vs Unam Pumas Nu",
-      "home_name": "Club America Nu",
-      "away_name": "Unam Pumas Nu",
-      "date": "15/12/2026",
-      "time": "08:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/988d4c293006d45d1f453c9ee2884022.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/920c76f9a745c87b6d43aaeb8483a960.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv333.live/truc-tiep/houston-rockets-vs-new-york-knicks-luc-0830-ngay-15-12-2026-edq0esdrom0fekx": {
-      "match_url": "https://colatv333.live/truc-tiep/houston-rockets-vs-new-york-knicks-luc-0830-ngay-15-12-2026-edq0esdrom0fekx",
-      "name": "Houston Rockets vs New York Knicks",
-      "home_name": "Houston Rockets",
-      "away_name": "New York Knicks",
-      "date": "15/12/2026",
-      "time": "08:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/bcfe797437f18526ff4e62177021f638.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    }
-  },
+  "matches": {},
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
