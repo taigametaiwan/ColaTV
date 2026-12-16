@@ -1,19 +1,225 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-16T15:00:01.667140+07:00",
+  "generated_at_vietnam": "2026-12-17T01:53:09.892471+07:00",
   "summary": {
-    "discovered_match_pages": 0,
-    "metadata_pages_read": 0,
+    "discovered_match_pages": 12,
+    "metadata_pages_read": 12,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [],
+    "match_urls": [
+      "https://colatv555.live/truc-tiep/clb-girona-vs-alaves-luc-0100-ngay-17-12-2026-xvkjoi2mlp8f879",
+      "https://colatv555.live/truc-tiep/reus-fc-reddis-vs-real-sociedad-luc-0100-ngay-17-12-2026-ndkz6i28xywuxq3",
+      "https://colatv555.live/truc-tiep/castellon-vs-clb-albacete-luc-0100-ngay-17-12-2026-oj7x9imw9l2a47g",
+      "https://colatv555.live/truc-tiep/atromitos-vs-aek-athens-fc-luc-0000-ngay-17-12-2026-wv78xiv4p9jhokr",
+      "https://colatv555.live/truc-tiep/ac-milan-u19-vs-parma-u19-luc-0000-ngay-17-12-2026-jr7owip4omjcgq0",
+      "https://colatv555.live/truc-tiep/gvvv-veenendaal-vs-feyenoord-luc-0045-ngay-17-12-2026-63kv9i6moleax7e",
+      "https://colatv555.live/truc-tiep/el-masry-vs-ghazl-el-mahallah-luc-0100-ngay-17-12-2026-ndkz6i3w4ypcxq3",
+      "https://colatv555.live/truc-tiep/enppi-vs-el-gaish-luc-0100-ngay-17-12-2026-527r3i4g2xgs47e",
+      "https://colatv555.live/truc-tiep/jagiellonia-bialystok-vs-clb-pogon-luc-0200-ngay-17-12-2026-jek33i8r010a9ko",
+      "https://colatv555.live/truc-tiep/hoek-vs-az-alkmaar-luc-0200-ngay-17-12-2026-o07dnindmz9amkn",
+      "https://colatv555.live/truc-tiep/crystal-palace-vs-sunderland-luc-0230-ngay-17-12-2026-zrkn6i1m261fwql",
+      "https://colatv555.live/truc-tiep/arosa-sc-vs-atletico-madrid-luc-0300-ngay-17-12-2026-9gklzi5ynexhm7x"
+    ],
     "errors": {}
   },
-  "matches": {},
+  "matches": {
+    "https://colatv555.live/truc-tiep/clb-girona-vs-alaves-luc-0100-ngay-17-12-2026-xvkjoi2mlp8f879": {
+      "match_url": "https://colatv555.live/truc-tiep/clb-girona-vs-alaves-luc-0100-ngay-17-12-2026-xvkjoi2mlp8f879",
+      "name": "Clb Girona vs Alaves",
+      "home_name": "Clb Girona",
+      "away_name": "Alaves",
+      "date": "17/12/2026",
+      "time": "01:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/006ce259b33ef72dd5570cfa8dc39f38.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/fffbebaa7a0c3c2db7e8d637a3de1811.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/reus-fc-reddis-vs-real-sociedad-luc-0100-ngay-17-12-2026-ndkz6i28xywuxq3": {
+      "match_url": "https://colatv555.live/truc-tiep/reus-fc-reddis-vs-real-sociedad-luc-0100-ngay-17-12-2026-ndkz6i28xywuxq3",
+      "name": "Reus Fc Reddis vs Real Sociedad",
+      "home_name": "Reus Fc Reddis",
+      "away_name": "Real Sociedad",
+      "date": "17/12/2026",
+      "time": "01:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/9cbf9acbfe6fea03015207e2b5d97a84.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/579db6e95905545973035e6eab8df2cd.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/castellon-vs-clb-albacete-luc-0100-ngay-17-12-2026-oj7x9imw9l2a47g": {
+      "match_url": "https://colatv555.live/truc-tiep/castellon-vs-clb-albacete-luc-0100-ngay-17-12-2026-oj7x9imw9l2a47g",
+      "name": "Castellon vs Clb Albacete",
+      "home_name": "Castellon",
+      "away_name": "Clb Albacete",
+      "date": "17/12/2026",
+      "time": "01:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/ff7fc9b2fbb5adb548b62c8a1d342d16.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/a2f731e9147f64082f22b9a561425308.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/atromitos-vs-aek-athens-fc-luc-0000-ngay-17-12-2026-wv78xiv4p9jhokr": {
+      "match_url": "https://colatv555.live/truc-tiep/atromitos-vs-aek-athens-fc-luc-0000-ngay-17-12-2026-wv78xiv4p9jhokr",
+      "name": "Atromitos vs Aek Athens Fc",
+      "home_name": "Atromitos",
+      "away_name": "Aek Athens Fc",
+      "date": "17/12/2026",
+      "time": "00:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/71fc6cf6d852d63fd4a4c6aa42337a3c.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/12dcc69bef67aa2a93107e940ee89144.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/ac-milan-u19-vs-parma-u19-luc-0000-ngay-17-12-2026-jr7owip4omjcgq0": {
+      "match_url": "https://colatv555.live/truc-tiep/ac-milan-u19-vs-parma-u19-luc-0000-ngay-17-12-2026-jr7owip4omjcgq0",
+      "name": "Ac Milan U19 vs Parma U19",
+      "home_name": "Ac Milan U19",
+      "away_name": "Parma U19",
+      "date": "17/12/2026",
+      "time": "00:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/f5ba4b2e365f97788217773698d9ac75.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/bc7b022f17fc8c1ada066d3370f5aecb.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/gvvv-veenendaal-vs-feyenoord-luc-0045-ngay-17-12-2026-63kv9i6moleax7e": {
+      "match_url": "https://colatv555.live/truc-tiep/gvvv-veenendaal-vs-feyenoord-luc-0045-ngay-17-12-2026-63kv9i6moleax7e",
+      "name": "Gvvv Veenendaal vs Feyenoord",
+      "home_name": "Gvvv Veenendaal",
+      "away_name": "Feyenoord",
+      "date": "17/12/2026",
+      "time": "00:45",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/080dafeea114546ffaeedfc632e03604.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/44073f2d2c979a9388f98505ac3b754d.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/el-masry-vs-ghazl-el-mahallah-luc-0100-ngay-17-12-2026-ndkz6i3w4ypcxq3": {
+      "match_url": "https://colatv555.live/truc-tiep/el-masry-vs-ghazl-el-mahallah-luc-0100-ngay-17-12-2026-ndkz6i3w4ypcxq3",
+      "name": "El Masry vs Ghazl El Mahallah",
+      "home_name": "El Masry",
+      "away_name": "Ghazl El Mahallah",
+      "date": "17/12/2026",
+      "time": "01:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/1e724366f6bee2eb1e7dd707a3f7f671.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/dc6da5d579f4ffcc2574f14a19ce7a98.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/enppi-vs-el-gaish-luc-0100-ngay-17-12-2026-527r3i4g2xgs47e": {
+      "match_url": "https://colatv555.live/truc-tiep/enppi-vs-el-gaish-luc-0100-ngay-17-12-2026-527r3i4g2xgs47e",
+      "name": "Enppi vs El Gaish",
+      "home_name": "Enppi",
+      "away_name": "El Gaish",
+      "date": "17/12/2026",
+      "time": "01:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/bacc15441ed99eaad038d4ceb86751d6.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/jagiellonia-bialystok-vs-clb-pogon-luc-0200-ngay-17-12-2026-jek33i8r010a9ko": {
+      "match_url": "https://colatv555.live/truc-tiep/jagiellonia-bialystok-vs-clb-pogon-luc-0200-ngay-17-12-2026-jek33i8r010a9ko",
+      "name": "Jagiellonia Bialystok vs Clb Pogon",
+      "home_name": "Jagiellonia Bialystok",
+      "away_name": "Clb Pogon",
+      "date": "17/12/2026",
+      "time": "02:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/b0fa01690e4a5c944c861b245b42d5b4.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/7b7d2b65c1ee63aee9e79ebafb2f0bc7.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/hoek-vs-az-alkmaar-luc-0200-ngay-17-12-2026-o07dnindmz9amkn": {
+      "match_url": "https://colatv555.live/truc-tiep/hoek-vs-az-alkmaar-luc-0200-ngay-17-12-2026-o07dnindmz9amkn",
+      "name": "Hoek vs Az Alkmaar",
+      "home_name": "Hoek",
+      "away_name": "Az Alkmaar",
+      "date": "17/12/2026",
+      "time": "02:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/4bfe273a36f260e9b6cd3394c103b3a1.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/e52b745126bbb6bdddc90b91b44413ae.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/crystal-palace-vs-sunderland-luc-0230-ngay-17-12-2026-zrkn6i1m261fwql": {
+      "match_url": "https://colatv555.live/truc-tiep/crystal-palace-vs-sunderland-luc-0230-ngay-17-12-2026-zrkn6i1m261fwql",
+      "name": "Crystal Palace vs Sunderland",
+      "home_name": "Crystal Palace",
+      "away_name": "Sunderland",
+      "date": "17/12/2026",
+      "time": "02:30",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/42396d18444156e640c37476c2b41b93.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/957bdc50c307e2a9b526b34b3792da1a.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv555.live/truc-tiep/arosa-sc-vs-atletico-madrid-luc-0300-ngay-17-12-2026-9gklzi5ynexhm7x": {
+      "match_url": "https://colatv555.live/truc-tiep/arosa-sc-vs-atletico-madrid-luc-0300-ngay-17-12-2026-9gklzi5ynexhm7x",
+      "name": "Arosa Sc vs Atletico Madrid",
+      "home_name": "Arosa Sc",
+      "away_name": "Atletico Madrid",
+      "date": "17/12/2026",
+      "time": "03:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/99c6d02ae9b1b187e31da97826d74660.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/390977b0421bce136c562057ea171ecf.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    }
+  },
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
