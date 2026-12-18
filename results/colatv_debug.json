@@ -1,123 +1,19 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-19T03:28:50.833762+07:00",
+  "generated_at_vietnam": "2026-12-19T06:52:05.672584+07:00",
   "summary": {
-    "discovered_match_pages": 6,
-    "metadata_pages_read": 6,
+    "discovered_match_pages": 0,
+    "metadata_pages_read": 0,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [
-      "https://colatv666.live/truc-tiep/fc-bayern-mnchen-vs-sv-werder-bremen-luc-0230-ngay-19-12-2026-ndkz6i30g3pbxq3",
-      "https://colatv666.live/truc-tiep/us-lecce-vs-inter-milan-luc-0245-ngay-19-12-2026-g6763i5ovx2fo7r",
-      "https://colatv666.live/truc-tiep/clb-telstar-vs-willem-ii-luc-0200-ngay-19-12-2026-ndkz6i3ygg8ixq3",
-      "https://colatv666.live/truc-tiep/bayonne-vs-angers-sco-luc-0245-ngay-19-12-2026-l6kegirxvvouv75",
-      "https://colatv666.live/truc-tiep/clermont-foot-63-vs-red-star-luc-0245-ngay-19-12-2026-xvkjoi2mllea879",
-      "https://colatv666.live/truc-tiep/west-bromwich-vs-clb-sheffield-united-luc-0300-ngay-19-12-2026-69759ig4v5ptgk2"
-    ],
+    "match_urls": [],
     "errors": {}
   },
-  "matches": {
-    "https://colatv666.live/truc-tiep/fc-bayern-mnchen-vs-sv-werder-bremen-luc-0230-ngay-19-12-2026-ndkz6i30g3pbxq3": {
-      "match_url": "https://colatv666.live/truc-tiep/fc-bayern-mnchen-vs-sv-werder-bremen-luc-0230-ngay-19-12-2026-ndkz6i30g3pbxq3",
-      "name": "Fc Bayern Mnchen vs Sv Werder Bremen",
-      "home_name": "Fc Bayern Mnchen",
-      "away_name": "Sv Werder Bremen",
-      "date": "19/12/2026",
-      "time": "02:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/ef19a84a6745fe57aa786873d2b18e8a.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/82e3b03a1df3d7ae3d38e9fdd24fe622.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv666.live/truc-tiep/us-lecce-vs-inter-milan-luc-0245-ngay-19-12-2026-g6763i5ovx2fo7r": {
-      "match_url": "https://colatv666.live/truc-tiep/us-lecce-vs-inter-milan-luc-0245-ngay-19-12-2026-g6763i5ovx2fo7r",
-      "name": "Us Lecce vs Inter Milan",
-      "home_name": "Us Lecce",
-      "away_name": "Inter Milan",
-      "date": "19/12/2026",
-      "time": "02:45",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/777d0840066313da8c0f85977e9178be.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/aa2245702c40f77799a5ad4b119581a8.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv666.live/truc-tiep/clb-telstar-vs-willem-ii-luc-0200-ngay-19-12-2026-ndkz6i3ygg8ixq3": {
-      "match_url": "https://colatv666.live/truc-tiep/clb-telstar-vs-willem-ii-luc-0200-ngay-19-12-2026-ndkz6i3ygg8ixq3",
-      "name": "Clb Telstar vs Willem Ii",
-      "home_name": "Clb Telstar",
-      "away_name": "Willem Ii",
-      "date": "19/12/2026",
-      "time": "02:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/f2e98454cf2fc81dea92c1401521eac1.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/7b10a020a3acd1ed95d783a1dfa3498e.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv666.live/truc-tiep/bayonne-vs-angers-sco-luc-0245-ngay-19-12-2026-l6kegirxvvouv75": {
-      "match_url": "https://colatv666.live/truc-tiep/bayonne-vs-angers-sco-luc-0245-ngay-19-12-2026-l6kegirxvvouv75",
-      "name": "Bayonne vs Angers Sco",
-      "home_name": "Bayonne",
-      "away_name": "Angers Sco",
-      "date": "19/12/2026",
-      "time": "02:45",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/39f45eed424751d3c5396fd88e5b61f3.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/526150064f4f983d670deb33fa6385b6.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv666.live/truc-tiep/clermont-foot-63-vs-red-star-luc-0245-ngay-19-12-2026-xvkjoi2mllea879": {
-      "match_url": "https://colatv666.live/truc-tiep/clermont-foot-63-vs-red-star-luc-0245-ngay-19-12-2026-xvkjoi2mllea879",
-      "name": "Clermont Foot 63 vs Red Star",
-      "home_name": "Clermont Foot 63",
-      "away_name": "Red Star",
-      "date": "19/12/2026",
-      "time": "02:45",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/53bcb0dffb14a347071436feb56a6436.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/edbfeea99762e34ba21a25d78fe741dc.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv666.live/truc-tiep/west-bromwich-vs-clb-sheffield-united-luc-0300-ngay-19-12-2026-69759ig4v5ptgk2": {
-      "match_url": "https://colatv666.live/truc-tiep/west-bromwich-vs-clb-sheffield-united-luc-0300-ngay-19-12-2026-69759ig4v5ptgk2",
-      "name": "West Bromwich vs Clb Sheffield United",
-      "home_name": "West Bromwich",
-      "away_name": "Clb Sheffield United",
-      "date": "19/12/2026",
-      "time": "03:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/8663a7bedcf20394242d069637e67219.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    }
-  },
+  "matches": {},
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
