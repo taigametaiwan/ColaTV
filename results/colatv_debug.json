@@ -1,117 +1,19 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-19T22:51:07.636524+07:00",
+  "generated_at_vietnam": "2026-12-20T02:45:39.177823+07:00",
   "summary": {
-    "discovered_match_pages": 6,
-    "metadata_pages_read": 6,
+    "discovered_match_pages": 0,
+    "metadata_pages_read": 0,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [
-      "https://colatv777.live/truc-tiep/manchester-city-vs-hull-city-luc-2200-ngay-19-12-2026-vmqy9iv95zjsgk9",
-      "https://colatv777.live/truc-tiep/leeds-united-vs-fulham-luc-2200-ngay-19-12-2026-g6763i5o8y8uo7r",
-      "https://colatv777.live/truc-tiep/bournemouth-vs-coventry-luc-2200-ngay-19-12-2026-9gklzi1edmoim7x",
-      "https://colatv777.live/truc-tiep/valencia-cf-vs-clb-espanyol-luc-2215-ngay-19-12-2026-34kgmio6mz6seko",
-      "https://colatv777.live/truc-tiep/us-sassuolo-calcio-vs-clb-parma-luc-2100-ngay-19-12-2026-9gklzi1e085fm7x",
-      "https://colatv777.live/truc-tiep/bayer-04-leverkusen-vs-eintracht-frankfurt-luc-2130-ngay-19-12-2026-63kv9igl364fx7e"
-    ],
+    "match_urls": [],
     "errors": {}
   },
-  "matches": {
-    "https://colatv777.live/truc-tiep/manchester-city-vs-hull-city-luc-2200-ngay-19-12-2026-vmqy9iv95zjsgk9": {
-      "match_url": "https://colatv777.live/truc-tiep/manchester-city-vs-hull-city-luc-2200-ngay-19-12-2026-vmqy9iv95zjsgk9",
-      "name": "Manchester City vs Hull City",
-      "home_name": "Manchester City",
-      "away_name": "Hull City",
-      "date": "19/12/2026",
-      "time": "22:00",
-      "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/leeds-united-vs-fulham-luc-2200-ngay-19-12-2026-g6763i5o8y8uo7r": {
-      "match_url": "https://colatv777.live/truc-tiep/leeds-united-vs-fulham-luc-2200-ngay-19-12-2026-g6763i5o8y8uo7r",
-      "name": "Leeds United vs Fulham",
-      "home_name": "Leeds United",
-      "away_name": "Fulham",
-      "date": "19/12/2026",
-      "time": "22:00",
-      "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/bournemouth-vs-coventry-luc-2200-ngay-19-12-2026-9gklzi1edmoim7x": {
-      "match_url": "https://colatv777.live/truc-tiep/bournemouth-vs-coventry-luc-2200-ngay-19-12-2026-9gklzi1edmoim7x",
-      "name": "Bournemouth vs Coventry",
-      "home_name": "Bournemouth",
-      "away_name": "Coventry",
-      "date": "19/12/2026",
-      "time": "22:00",
-      "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/valencia-cf-vs-clb-espanyol-luc-2215-ngay-19-12-2026-34kgmio6mz6seko": {
-      "match_url": "https://colatv777.live/truc-tiep/valencia-cf-vs-clb-espanyol-luc-2215-ngay-19-12-2026-34kgmio6mz6seko",
-      "name": "Valencia Cf vs Clb Espanyol",
-      "home_name": "Valencia Cf",
-      "away_name": "Clb Espanyol",
-      "date": "19/12/2026",
-      "time": "22:15",
-      "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/us-sassuolo-calcio-vs-clb-parma-luc-2100-ngay-19-12-2026-9gklzi1e085fm7x": {
-      "match_url": "https://colatv777.live/truc-tiep/us-sassuolo-calcio-vs-clb-parma-luc-2100-ngay-19-12-2026-9gklzi1e085fm7x",
-      "name": "Us Sassuolo Calcio vs Clb Parma",
-      "home_name": "Us Sassuolo Calcio",
-      "away_name": "Clb Parma",
-      "date": "19/12/2026",
-      "time": "21:00",
-      "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/bayer-04-leverkusen-vs-eintracht-frankfurt-luc-2130-ngay-19-12-2026-63kv9igl364fx7e": {
-      "match_url": "https://colatv777.live/truc-tiep/bayer-04-leverkusen-vs-eintracht-frankfurt-luc-2130-ngay-19-12-2026-63kv9igl364fx7e",
-      "name": "Bayer 04 Leverkusen vs Eintracht Frankfurt",
-      "home_name": "Bayer 04 Leverkusen",
-      "away_name": "Eintracht Frankfurt",
-      "date": "19/12/2026",
-      "time": "21:30",
-      "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
-      ]
-    }
-  },
+  "matches": {},
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
