@@ -1,6 +1,6 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-19T17:40:49.243399+07:00",
+  "generated_at_vietnam": "2026-12-19T22:51:07.636524+07:00",
   "summary": {
     "discovered_match_pages": 6,
     "metadata_pages_read": 6,
@@ -11,87 +11,23 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv777.live/truc-tiep/konyaspor-vs-clb-eyupspor-luc-1730-ngay-19-12-2026-ndkz6i346p8sxq3",
-      "https://colatv777.live/truc-tiep/south-east-melbourne-vs-sydney-luc-1600-ngay-19-12-2026-vrqw9s9pwdza47n",
-      "https://colatv777.live/truc-tiep/khanh-hoa-vs-dai-hoc-van-hien-luc-1700-ngay-19-12-2026-8lk2diredyehz73",
-      "https://colatv777.live/truc-tiep/perth-nu-vs-ws-wanderers-nu-luc-1800-ngay-19-12-2026-69759igore4bgk2",
-      "https://colatv777.live/truc-tiep/rayong-fc-vs-bangkok-utd-luc-1800-ngay-19-12-2026-jek33i849zzc9ko",
-      "https://colatv777.live/truc-tiep/clb-rudes-vs-gorica-luc-1830-ngay-19-12-2026-m2q15izx1p9ue76"
+      "https://colatv777.live/truc-tiep/manchester-city-vs-hull-city-luc-2200-ngay-19-12-2026-vmqy9iv95zjsgk9",
+      "https://colatv777.live/truc-tiep/leeds-united-vs-fulham-luc-2200-ngay-19-12-2026-g6763i5o8y8uo7r",
+      "https://colatv777.live/truc-tiep/bournemouth-vs-coventry-luc-2200-ngay-19-12-2026-9gklzi1edmoim7x",
+      "https://colatv777.live/truc-tiep/valencia-cf-vs-clb-espanyol-luc-2215-ngay-19-12-2026-34kgmio6mz6seko",
+      "https://colatv777.live/truc-tiep/us-sassuolo-calcio-vs-clb-parma-luc-2100-ngay-19-12-2026-9gklzi1e085fm7x",
+      "https://colatv777.live/truc-tiep/bayer-04-leverkusen-vs-eintracht-frankfurt-luc-2130-ngay-19-12-2026-63kv9igl364fx7e"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv777.live/truc-tiep/konyaspor-vs-clb-eyupspor-luc-1730-ngay-19-12-2026-ndkz6i346p8sxq3": {
-      "match_url": "https://colatv777.live/truc-tiep/konyaspor-vs-clb-eyupspor-luc-1730-ngay-19-12-2026-ndkz6i346p8sxq3",
-      "name": "Konyaspor vs Clb Eyupspor",
-      "home_name": "Konyaspor",
-      "away_name": "Clb Eyupspor",
+    "https://colatv777.live/truc-tiep/manchester-city-vs-hull-city-luc-2200-ngay-19-12-2026-vmqy9iv95zjsgk9": {
+      "match_url": "https://colatv777.live/truc-tiep/manchester-city-vs-hull-city-luc-2200-ngay-19-12-2026-vmqy9iv95zjsgk9",
+      "name": "Manchester City vs Hull City",
+      "home_name": "Manchester City",
+      "away_name": "Hull City",
       "date": "19/12/2026",
-      "time": "17:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/e75f8b4e1baab3060dbe5ba983a3b49c.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/5a15fbeafbace6653cf789b2a252615f.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/south-east-melbourne-vs-sydney-luc-1600-ngay-19-12-2026-vrqw9s9pwdza47n": {
-      "match_url": "https://colatv777.live/truc-tiep/south-east-melbourne-vs-sydney-luc-1600-ngay-19-12-2026-vrqw9s9pwdza47n",
-      "name": "South East Melbourne vs Sydney",
-      "home_name": "South East Melbourne",
-      "away_name": "Sydney",
-      "date": "19/12/2026",
-      "time": "16:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/fb957ad093d309e8c337aeb83ebe7857.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/eba4bbba15054de591179e0001ab718b.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/khanh-hoa-vs-dai-hoc-van-hien-luc-1700-ngay-19-12-2026-8lk2diredyehz73": {
-      "match_url": "https://colatv777.live/truc-tiep/khanh-hoa-vs-dai-hoc-van-hien-luc-1700-ngay-19-12-2026-8lk2diredyehz73",
-      "name": "Khanh Hoa vs Dai Hoc Van Hien",
-      "home_name": "Khanh Hoa",
-      "away_name": "Dai Hoc Van Hien",
-      "date": "19/12/2026",
-      "time": "17:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/6d4c74bfc709d561f3bed627af4218f3.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/9610ddd41e9e46f5db6a61850e1e0183.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/perth-nu-vs-ws-wanderers-nu-luc-1800-ngay-19-12-2026-69759igore4bgk2": {
-      "match_url": "https://colatv777.live/truc-tiep/perth-nu-vs-ws-wanderers-nu-luc-1800-ngay-19-12-2026-69759igore4bgk2",
-      "name": "Perth Nu vs Ws Wanderers Nu",
-      "home_name": "Perth Nu",
-      "away_name": "Ws Wanderers Nu",
-      "date": "19/12/2026",
-      "time": "18:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/bb0af557092493a7ef9f5f3f0590e13b.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/rayong-fc-vs-bangkok-utd-luc-1800-ngay-19-12-2026-jek33i849zzc9ko": {
-      "match_url": "https://colatv777.live/truc-tiep/rayong-fc-vs-bangkok-utd-luc-1800-ngay-19-12-2026-jek33i849zzc9ko",
-      "name": "Rayong Fc vs Bangkok Utd",
-      "home_name": "Rayong Fc",
-      "away_name": "Bangkok Utd",
-      "date": "19/12/2026",
-      "time": "18:00",
+      "time": "22:00",
       "league": "",
       "home_logo": "",
       "away_logo": "",
@@ -100,20 +36,79 @@
         "Ngày giờ ưu tiên lấy từ slug URL."
       ]
     },
-    "https://colatv777.live/truc-tiep/clb-rudes-vs-gorica-luc-1830-ngay-19-12-2026-m2q15izx1p9ue76": {
-      "match_url": "https://colatv777.live/truc-tiep/clb-rudes-vs-gorica-luc-1830-ngay-19-12-2026-m2q15izx1p9ue76",
-      "name": "Clb Rudes vs Gorica",
-      "home_name": "Clb Rudes",
-      "away_name": "Gorica",
+    "https://colatv777.live/truc-tiep/leeds-united-vs-fulham-luc-2200-ngay-19-12-2026-g6763i5o8y8uo7r": {
+      "match_url": "https://colatv777.live/truc-tiep/leeds-united-vs-fulham-luc-2200-ngay-19-12-2026-g6763i5o8y8uo7r",
+      "name": "Leeds United vs Fulham",
+      "home_name": "Leeds United",
+      "away_name": "Fulham",
       "date": "19/12/2026",
-      "time": "18:30",
+      "time": "22:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/5c84cb6e7c5225c625cb3735e4328ba7.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/3e6e5e8786dec658af1eb302b1869c61.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/bournemouth-vs-coventry-luc-2200-ngay-19-12-2026-9gklzi1edmoim7x": {
+      "match_url": "https://colatv777.live/truc-tiep/bournemouth-vs-coventry-luc-2200-ngay-19-12-2026-9gklzi1edmoim7x",
+      "name": "Bournemouth vs Coventry",
+      "home_name": "Bournemouth",
+      "away_name": "Coventry",
+      "date": "19/12/2026",
+      "time": "22:00",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/valencia-cf-vs-clb-espanyol-luc-2215-ngay-19-12-2026-34kgmio6mz6seko": {
+      "match_url": "https://colatv777.live/truc-tiep/valencia-cf-vs-clb-espanyol-luc-2215-ngay-19-12-2026-34kgmio6mz6seko",
+      "name": "Valencia Cf vs Clb Espanyol",
+      "home_name": "Valencia Cf",
+      "away_name": "Clb Espanyol",
+      "date": "19/12/2026",
+      "time": "22:15",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/us-sassuolo-calcio-vs-clb-parma-luc-2100-ngay-19-12-2026-9gklzi1e085fm7x": {
+      "match_url": "https://colatv777.live/truc-tiep/us-sassuolo-calcio-vs-clb-parma-luc-2100-ngay-19-12-2026-9gklzi1e085fm7x",
+      "name": "Us Sassuolo Calcio vs Clb Parma",
+      "home_name": "Us Sassuolo Calcio",
+      "away_name": "Clb Parma",
+      "date": "19/12/2026",
+      "time": "21:00",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/bayer-04-leverkusen-vs-eintracht-frankfurt-luc-2130-ngay-19-12-2026-63kv9igl364fx7e": {
+      "match_url": "https://colatv777.live/truc-tiep/bayer-04-leverkusen-vs-eintracht-frankfurt-luc-2130-ngay-19-12-2026-63kv9igl364fx7e",
+      "name": "Bayer 04 Leverkusen vs Eintracht Frankfurt",
+      "home_name": "Bayer 04 Leverkusen",
+      "away_name": "Eintracht Frankfurt",
+      "date": "19/12/2026",
+      "time": "21:30",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
       ]
     }
   },
