@@ -1,19 +1,123 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-19T06:52:05.672584+07:00",
+  "generated_at_vietnam": "2026-12-19T11:58:09.384959+07:00",
   "summary": {
-    "discovered_match_pages": 0,
-    "metadata_pages_read": 0,
+    "discovered_match_pages": 6,
+    "metadata_pages_read": 6,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [],
+    "match_urls": [
+      "https://colatv666.live/truc-tiep/wellington-phoenix-vs-auckland-fc-luc-1100-ngay-19-12-2026-o17pjiow09jfy7j",
+      "https://colatv666.live/truc-tiep/nagoya-grampus-vs-sanfrecce-hiroshima-luc-1200-ngay-19-12-2026-j374oi0yo96sgqo",
+      "https://colatv666.live/truc-tiep/chiba-vs-cerezo-osaka-luc-1100-ngay-19-12-2026-8lk2dirpxr3cz73",
+      "https://colatv666.live/truc-tiep/kyoto-sanga-vs-fagiano-okayama-luc-1100-ngay-19-12-2026-wv78xivz88mcokr",
+      "https://colatv666.live/truc-tiep/seoul-knights-vs-wonju-dongbu-promy-luc-1200-ngay-19-12-2026-vrqw9s9d463f47n",
+      "https://colatv666.live/truc-tiep/mito-hollyhock-vs-clb-tokyo-luc-1200-ngay-19-12-2026-34kgmio3zzzbeko"
+    ],
     "errors": {}
   },
-  "matches": {},
+  "matches": {
+    "https://colatv666.live/truc-tiep/wellington-phoenix-vs-auckland-fc-luc-1100-ngay-19-12-2026-o17pjiow09jfy7j": {
+      "match_url": "https://colatv666.live/truc-tiep/wellington-phoenix-vs-auckland-fc-luc-1100-ngay-19-12-2026-o17pjiow09jfy7j",
+      "name": "Wellington Phoenix vs Auckland Fc",
+      "home_name": "Wellington Phoenix",
+      "away_name": "Auckland Fc",
+      "date": "19/12/2026",
+      "time": "11:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/1162efa593827d2a7566b5862dee72e4.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/1d4c98a8072a4c3c0efc42a790d9c8cb.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv666.live/truc-tiep/nagoya-grampus-vs-sanfrecce-hiroshima-luc-1200-ngay-19-12-2026-j374oi0yo96sgqo": {
+      "match_url": "https://colatv666.live/truc-tiep/nagoya-grampus-vs-sanfrecce-hiroshima-luc-1200-ngay-19-12-2026-j374oi0yo96sgqo",
+      "name": "Nagoya Grampus vs Sanfrecce Hiroshima",
+      "home_name": "Nagoya Grampus",
+      "away_name": "Sanfrecce Hiroshima",
+      "date": "19/12/2026",
+      "time": "12:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/32aa68e1fa3d62dad572d19b21a09353.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/c81d5ff7a33a4f6a9312a8703f619352.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv666.live/truc-tiep/chiba-vs-cerezo-osaka-luc-1100-ngay-19-12-2026-8lk2dirpxr3cz73": {
+      "match_url": "https://colatv666.live/truc-tiep/chiba-vs-cerezo-osaka-luc-1100-ngay-19-12-2026-8lk2dirpxr3cz73",
+      "name": "Chiba vs Cerezo Osaka",
+      "home_name": "Chiba",
+      "away_name": "Cerezo Osaka",
+      "date": "19/12/2026",
+      "time": "11:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/9ce2dfe0c36e6a9774eaecf9731375b6.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/ab10ee503e539e55a9a11a9ff202405a.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv666.live/truc-tiep/kyoto-sanga-vs-fagiano-okayama-luc-1100-ngay-19-12-2026-wv78xivz88mcokr": {
+      "match_url": "https://colatv666.live/truc-tiep/kyoto-sanga-vs-fagiano-okayama-luc-1100-ngay-19-12-2026-wv78xivz88mcokr",
+      "name": "Kyoto Sanga vs Fagiano Okayama",
+      "home_name": "Kyoto Sanga",
+      "away_name": "Fagiano Okayama",
+      "date": "19/12/2026",
+      "time": "11:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/7d6fa50ea67cde7d66612a8189897ba5.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/fb5c6121bf5b351f60ebf8ffd5b9d887.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv666.live/truc-tiep/seoul-knights-vs-wonju-dongbu-promy-luc-1200-ngay-19-12-2026-vrqw9s9d463f47n": {
+      "match_url": "https://colatv666.live/truc-tiep/seoul-knights-vs-wonju-dongbu-promy-luc-1200-ngay-19-12-2026-vrqw9s9d463f47n",
+      "name": "Seoul Knights vs Wonju Dongbu Promy",
+      "home_name": "Seoul Knights",
+      "away_name": "Wonju Dongbu Promy",
+      "date": "19/12/2026",
+      "time": "12:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/basketball/team/2ff3c6a0bc1b8b688fb0b8fa15c34b0a.png!w80",
+      "away_logo": "https://img.cltvap.cc/basketball/team/e94f441698752284a7b2f6c37ea3aee6.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv666.live/truc-tiep/mito-hollyhock-vs-clb-tokyo-luc-1200-ngay-19-12-2026-34kgmio3zzzbeko": {
+      "match_url": "https://colatv666.live/truc-tiep/mito-hollyhock-vs-clb-tokyo-luc-1200-ngay-19-12-2026-34kgmio3zzzbeko",
+      "name": "Mito Hollyhock vs Clb Tokyo",
+      "home_name": "Mito Hollyhock",
+      "away_name": "Clb Tokyo",
+      "date": "19/12/2026",
+      "time": "12:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/9ead844240532c4e12d3eb45d2087924.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/333df39860930a21cf72b4e9664723ab.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    }
+  },
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
