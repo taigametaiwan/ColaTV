@@ -1,123 +1,19 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-21T05:17:16.887190+07:00",
+  "generated_at_vietnam": "2026-12-21T08:31:29.383439+07:00",
   "summary": {
-    "discovered_match_pages": 6,
-    "metadata_pages_read": 6,
+    "discovered_match_pages": 0,
+    "metadata_pages_read": 0,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [
-      "https://colatv777.live/truc-tiep/santa-clara-vs-vitoria-guimaraes-luc-0330-ngay-21-12-2026-34kgmio8pw8heko",
-      "https://colatv777.live/truc-tiep/toronto-raptors-vs-houston-rockets-luc-0330-ngay-21-12-2026-g676jslzrdjhokr",
-      "https://colatv777.live/truc-tiep/miami-heat-vs-sacramento-kings-luc-0600-ngay-21-12-2026-xvkjvszwnmei8k9",
-      "https://colatv777.live/truc-tiep/cleveland-cavaliers-vs-utah-jazz-luc-0600-ngay-21-12-2026-l6kersm26xohvq5",
-      "https://colatv777.live/truc-tiep/new-orleans-pelicans-vs-san-antonio-spurs-luc-0700-ngay-21-12-2026-zrknxs5ye9rtwql",
-      "https://colatv777.live/truc-tiep/atlanta-hawks-vs-oklahoma-city-thunder-luc-0700-ngay-21-12-2026-m2q19sryweofek6"
-    ],
+    "match_urls": [],
     "errors": {}
   },
-  "matches": {
-    "https://colatv777.live/truc-tiep/santa-clara-vs-vitoria-guimaraes-luc-0330-ngay-21-12-2026-34kgmio8pw8heko": {
-      "match_url": "https://colatv777.live/truc-tiep/santa-clara-vs-vitoria-guimaraes-luc-0330-ngay-21-12-2026-34kgmio8pw8heko",
-      "name": "Santa Clara vs Vitoria Guimaraes",
-      "home_name": "Santa Clara",
-      "away_name": "Vitoria Guimaraes",
-      "date": "21/12/2026",
-      "time": "03:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/0c5162e7f8371cb6972ca6413bf228e8.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/ad97b71fe0d8df0e60f7c534fee24132.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/toronto-raptors-vs-houston-rockets-luc-0330-ngay-21-12-2026-g676jslzrdjhokr": {
-      "match_url": "https://colatv777.live/truc-tiep/toronto-raptors-vs-houston-rockets-luc-0330-ngay-21-12-2026-g676jslzrdjhokr",
-      "name": "Toronto Raptors vs Houston Rockets",
-      "home_name": "Toronto Raptors",
-      "away_name": "Houston Rockets",
-      "date": "21/12/2026",
-      "time": "03:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/bcfe797437f18526ff4e62177021f638.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/miami-heat-vs-sacramento-kings-luc-0600-ngay-21-12-2026-xvkjvszwnmei8k9": {
-      "match_url": "https://colatv777.live/truc-tiep/miami-heat-vs-sacramento-kings-luc-0600-ngay-21-12-2026-xvkjvszwnmei8k9",
-      "name": "Miami Heat vs Sacramento Kings",
-      "home_name": "Miami Heat",
-      "away_name": "Sacramento Kings",
-      "date": "21/12/2026",
-      "time": "06:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/cleveland-cavaliers-vs-utah-jazz-luc-0600-ngay-21-12-2026-l6kersm26xohvq5": {
-      "match_url": "https://colatv777.live/truc-tiep/cleveland-cavaliers-vs-utah-jazz-luc-0600-ngay-21-12-2026-l6kersm26xohvq5",
-      "name": "Cleveland Cavaliers vs Utah Jazz",
-      "home_name": "Cleveland Cavaliers",
-      "away_name": "Utah Jazz",
-      "date": "21/12/2026",
-      "time": "06:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/8c88df221129169246c5b8a82955fa34.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/new-orleans-pelicans-vs-san-antonio-spurs-luc-0700-ngay-21-12-2026-zrknxs5ye9rtwql": {
-      "match_url": "https://colatv777.live/truc-tiep/new-orleans-pelicans-vs-san-antonio-spurs-luc-0700-ngay-21-12-2026-zrknxs5ye9rtwql",
-      "name": "New Orleans Pelicans vs San Antonio Spurs",
-      "home_name": "New Orleans Pelicans",
-      "away_name": "San Antonio Spurs",
-      "date": "21/12/2026",
-      "time": "07:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/5305d1a7b721b5bef418041eff53ba82.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/atlanta-hawks-vs-oklahoma-city-thunder-luc-0700-ngay-21-12-2026-m2q19sryweofek6": {
-      "match_url": "https://colatv777.live/truc-tiep/atlanta-hawks-vs-oklahoma-city-thunder-luc-0700-ngay-21-12-2026-m2q19sryweofek6",
-      "name": "Atlanta Hawks vs Oklahoma City Thunder",
-      "home_name": "Atlanta Hawks",
-      "away_name": "Oklahoma City Thunder",
-      "date": "21/12/2026",
-      "time": "07:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/319e03be75fee4098a83b1d0e01940b7.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    }
-  },
+  "matches": {},
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
