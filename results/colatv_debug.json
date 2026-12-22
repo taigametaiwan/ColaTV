@@ -1,6 +1,6 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-22T14:00:12.112685+07:00",
+  "generated_at_vietnam": "2026-12-22T21:56:35.430662+07:00",
   "summary": {
     "discovered_match_pages": 6,
     "metadata_pages_read": 6,
@@ -11,110 +11,105 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv777.live/truc-tiep/new-zealand-breakers-vs-brisbane-bullets-luc-1330-ngay-22-12-2026-8lk2ys6mez8az73",
-      "https://colatv777.live/truc-tiep/dewa-united-fc-vs-bali-united-luc-1530-ngay-22-12-2026-ndqmliwl60mfrkv",
-      "https://colatv777.live/truc-tiep/malut-united-vs-clb-pss-sleman-luc-1530-ngay-22-12-2026-j374oi0jxzytgqo",
-      "https://colatv777.live/truc-tiep/psim-yogyakarta-vs-garudayaksa-fc-luc-1530-ngay-22-12-2026-g6763i5xje8uo7r",
-      "https://colatv777.live/truc-tiep/seoul-samsung-thunders-vs-mobis-phoebus-luc-1700-ngay-22-12-2026-vmqy6sn1v9rcgk9",
-      "https://colatv777.live/truc-tiep/hoang-anh-gia-lai-vs-hong-linh-ha-tinh-luc-1700-ngay-22-12-2026-g6763i5g3opbo7r"
+      "https://colatv777.live/truc-tiep/kasimpasa-vs-yesilyurt-belediyespor-luc-2030-ngay-22-12-2026-ndkz6i28gl5sxq3",
+      "https://colatv777.live/truc-tiep/goa-vs-mohun-bagan-luc-2100-ngay-22-12-2026-527r3i302vgs47e",
+      "https://colatv777.live/truc-tiep/clb-esperance-tunis-vs-zarzis-luc-2000-ngay-22-12-2026-34kgmiorxo5aeko",
+      "https://colatv777.live/truc-tiep/dhofar-vs-bahla-luc-2010-ngay-22-12-2026-ndkz6i28g35bxq3",
+      "https://colatv777.live/truc-tiep/felgueiras-u23-vs-clb-u23-sporting-lisbon-sad-luc-2200-ngay-22-12-2026-vmqy9iv4nerfgk9",
+      "https://colatv777.live/truc-tiep/gil-vicente-u23-vs-clb-u23-benfica-luc-2200-ngay-22-12-2026-9gklzi18reohm7x"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv777.live/truc-tiep/new-zealand-breakers-vs-brisbane-bullets-luc-1330-ngay-22-12-2026-8lk2ys6mez8az73": {
-      "match_url": "https://colatv777.live/truc-tiep/new-zealand-breakers-vs-brisbane-bullets-luc-1330-ngay-22-12-2026-8lk2ys6mez8az73",
-      "name": "New Zealand Breakers vs Brisbane Bullets",
-      "home_name": "New Zealand Breakers",
-      "away_name": "Brisbane Bullets",
+    "https://colatv777.live/truc-tiep/kasimpasa-vs-yesilyurt-belediyespor-luc-2030-ngay-22-12-2026-ndkz6i28gl5sxq3": {
+      "match_url": "https://colatv777.live/truc-tiep/kasimpasa-vs-yesilyurt-belediyespor-luc-2030-ngay-22-12-2026-ndkz6i28gl5sxq3",
+      "name": "Kasimpasa vs Yesilyurt Belediyespor",
+      "home_name": "Kasimpasa",
+      "away_name": "Yesilyurt Belediyespor",
       "date": "22/12/2026",
-      "time": "13:30",
+      "time": "20:30",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/n4e20cb4a61519f6a810b6b307ff8b574.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/80aa7ed27d9b9efbe7ac8b3d6e3798ef.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/483f6ade158f44eb24849b6076377355.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/541afe029632fec8de6393fc6a4ba3e2.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/dewa-united-fc-vs-bali-united-luc-1530-ngay-22-12-2026-ndqmliwl60mfrkv": {
-      "match_url": "https://colatv777.live/truc-tiep/dewa-united-fc-vs-bali-united-luc-1530-ngay-22-12-2026-ndqmliwl60mfrkv",
-      "name": "Dewa United Fc vs Bali United",
-      "home_name": "Dewa United Fc",
-      "away_name": "Bali United",
+    "https://colatv777.live/truc-tiep/goa-vs-mohun-bagan-luc-2100-ngay-22-12-2026-527r3i302vgs47e": {
+      "match_url": "https://colatv777.live/truc-tiep/goa-vs-mohun-bagan-luc-2100-ngay-22-12-2026-527r3i302vgs47e",
+      "name": "Goa vs Mohun Bagan",
+      "home_name": "Goa",
+      "away_name": "Mohun Bagan",
       "date": "22/12/2026",
-      "time": "15:30",
+      "time": "21:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/76db1148a0e8a7c8e98ab05814cab691.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/09fe2ecf88f68970da755f8655d5da8a.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+        "Ngày giờ ưu tiên lấy từ slug URL."
       ]
     },
-    "https://colatv777.live/truc-tiep/malut-united-vs-clb-pss-sleman-luc-1530-ngay-22-12-2026-j374oi0jxzytgqo": {
-      "match_url": "https://colatv777.live/truc-tiep/malut-united-vs-clb-pss-sleman-luc-1530-ngay-22-12-2026-j374oi0jxzytgqo",
-      "name": "Malut United vs Clb Pss Sleman",
-      "home_name": "Malut United",
-      "away_name": "Clb Pss Sleman",
+    "https://colatv777.live/truc-tiep/clb-esperance-tunis-vs-zarzis-luc-2000-ngay-22-12-2026-34kgmiorxo5aeko": {
+      "match_url": "https://colatv777.live/truc-tiep/clb-esperance-tunis-vs-zarzis-luc-2000-ngay-22-12-2026-34kgmiorxo5aeko",
+      "name": "Clb Esperance Tunis vs Zarzis",
+      "home_name": "Clb Esperance Tunis",
+      "away_name": "Zarzis",
       "date": "22/12/2026",
-      "time": "15:30",
+      "time": "20:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/2a0ed6cd242323e53d426715a55aedc0.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+        "Ngày giờ ưu tiên lấy từ slug URL."
       ]
     },
-    "https://colatv777.live/truc-tiep/psim-yogyakarta-vs-garudayaksa-fc-luc-1530-ngay-22-12-2026-g6763i5xje8uo7r": {
-      "match_url": "https://colatv777.live/truc-tiep/psim-yogyakarta-vs-garudayaksa-fc-luc-1530-ngay-22-12-2026-g6763i5xje8uo7r",
-      "name": "Psim Yogyakarta vs Garudayaksa Fc",
-      "home_name": "Psim Yogyakarta",
-      "away_name": "Garudayaksa Fc",
+    "https://colatv777.live/truc-tiep/dhofar-vs-bahla-luc-2010-ngay-22-12-2026-ndkz6i28g35bxq3": {
+      "match_url": "https://colatv777.live/truc-tiep/dhofar-vs-bahla-luc-2010-ngay-22-12-2026-ndkz6i28g35bxq3",
+      "name": "Dhofar vs Bahla",
+      "home_name": "Dhofar",
+      "away_name": "Bahla",
       "date": "22/12/2026",
-      "time": "15:30",
+      "time": "20:10",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/1a64731cd883e9d734e29a83301ea849.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+        "Ngày giờ ưu tiên lấy từ slug URL."
       ]
     },
-    "https://colatv777.live/truc-tiep/seoul-samsung-thunders-vs-mobis-phoebus-luc-1700-ngay-22-12-2026-vmqy6sn1v9rcgk9": {
-      "match_url": "https://colatv777.live/truc-tiep/seoul-samsung-thunders-vs-mobis-phoebus-luc-1700-ngay-22-12-2026-vmqy6sn1v9rcgk9",
-      "name": "Seoul Samsung Thunders vs Mobis Phoebus",
-      "home_name": "Seoul Samsung Thunders",
-      "away_name": "Mobis Phoebus",
+    "https://colatv777.live/truc-tiep/felgueiras-u23-vs-clb-u23-sporting-lisbon-sad-luc-2200-ngay-22-12-2026-vmqy9iv4nerfgk9": {
+      "match_url": "https://colatv777.live/truc-tiep/felgueiras-u23-vs-clb-u23-sporting-lisbon-sad-luc-2200-ngay-22-12-2026-vmqy9iv4nerfgk9",
+      "name": "Felgueiras U23 vs Clb U23 Sporting Lisbon Sad",
+      "home_name": "Felgueiras U23",
+      "away_name": "Clb U23 Sporting Lisbon Sad",
       "date": "22/12/2026",
-      "time": "17:00",
+      "time": "22:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/8e93da8386dc5b378446762993400ca7.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+        "Ngày giờ ưu tiên lấy từ slug URL."
       ]
     },
-    "https://colatv777.live/truc-tiep/hoang-anh-gia-lai-vs-hong-linh-ha-tinh-luc-1700-ngay-22-12-2026-g6763i5g3opbo7r": {
-      "match_url": "https://colatv777.live/truc-tiep/hoang-anh-gia-lai-vs-hong-linh-ha-tinh-luc-1700-ngay-22-12-2026-g6763i5g3opbo7r",
-      "name": "Hoang Anh Gia Lai vs Hong Linh Ha Tinh",
-      "home_name": "Hoang Anh Gia Lai",
-      "away_name": "Hong Linh Ha Tinh",
+    "https://colatv777.live/truc-tiep/gil-vicente-u23-vs-clb-u23-benfica-luc-2200-ngay-22-12-2026-9gklzi18reohm7x": {
+      "match_url": "https://colatv777.live/truc-tiep/gil-vicente-u23-vs-clb-u23-benfica-luc-2200-ngay-22-12-2026-9gklzi18reohm7x",
+      "name": "Gil Vicente U23 vs Clb U23 Benfica",
+      "home_name": "Gil Vicente U23",
+      "away_name": "Clb U23 Benfica",
       "date": "22/12/2026",
-      "time": "17:00",
+      "time": "22:00",
       "league": "",
-      "home_logo": "https://colatv777.live/assets/images/logo.png",
-      "away_logo": "https://colatv777.live/assets/images/icon_facebook.png",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+        "Ngày giờ ưu tiên lấy từ slug URL."
       ]
     }
   },
