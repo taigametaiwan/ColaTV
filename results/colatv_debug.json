@@ -1,19 +1,165 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-23T03:47:55.831611+07:00",
+  "generated_at_vietnam": "2026-12-23T08:15:59.714766+07:00",
   "summary": {
-    "discovered_match_pages": 0,
-    "metadata_pages_read": 0,
+    "discovered_match_pages": 9,
+    "metadata_pages_read": 9,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [],
+    "match_urls": [
+      "https://colatv777.live/truc-tiep/washington-wizards-vs-toronto-raptors-luc-0700-ngay-23-12-2026-jek3psd4g9mc9qo",
+      "https://colatv777.live/truc-tiep/oklahoma-city-thunder-vs-detroit-pistons-luc-0800-ngay-23-12-2026-o07dzsmrv24hmkn",
+      "https://colatv777.live/truc-tiep/club-america-nu-vs-monterrey-nu-luc-0900-ngay-23-12-2026-vrqwni084r6i4qn",
+      "https://colatv777.live/truc-tiep/golden-state-warriors-vs-dallas-mavericks-luc-1030-ngay-23-12-2026-vrqw9s9d3nmb47n",
+      "https://colatv777.live/truc-tiep/clb-madura-united-vs-persita-luc-1530-ngay-23-12-2026-m2q15izvl5jie76",
+      "https://colatv777.live/truc-tiep/melbourne-tigers-vs-cairns-taipans-luc-1600-ngay-23-12-2026-6975lsn92p5fgk2",
+      "https://colatv777.live/truc-tiep/machida-vs-kashiwa-reysol-luc-1630-ngay-23-12-2026-wv78xi1d5wlsokr",
+      "https://colatv777.live/truc-tiep/sanfrecce-hiroshima-vs-gamba-osaka-luc-1630-ngay-23-12-2026-edq09i2pygvieqx",
+      "https://colatv777.live/truc-tiep/shimizu-s-pulse-vs-kashima-antlers-luc-1700-ngay-23-12-2026-jek33imj5y9f9ko"
+    ],
     "errors": {}
   },
-  "matches": {},
+  "matches": {
+    "https://colatv777.live/truc-tiep/washington-wizards-vs-toronto-raptors-luc-0700-ngay-23-12-2026-jek3psd4g9mc9qo": {
+      "match_url": "https://colatv777.live/truc-tiep/washington-wizards-vs-toronto-raptors-luc-0700-ngay-23-12-2026-jek3psd4g9mc9qo",
+      "name": "Washington Wizards vs Toronto Raptors",
+      "home_name": "Washington Wizards",
+      "away_name": "Toronto Raptors",
+      "date": "23/12/2026",
+      "time": "07:00",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/oklahoma-city-thunder-vs-detroit-pistons-luc-0800-ngay-23-12-2026-o07dzsmrv24hmkn": {
+      "match_url": "https://colatv777.live/truc-tiep/oklahoma-city-thunder-vs-detroit-pistons-luc-0800-ngay-23-12-2026-o07dzsmrv24hmkn",
+      "name": "Oklahoma City Thunder vs Detroit Pistons",
+      "home_name": "Oklahoma City Thunder",
+      "away_name": "Detroit Pistons",
+      "date": "23/12/2026",
+      "time": "08:00",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/club-america-nu-vs-monterrey-nu-luc-0900-ngay-23-12-2026-vrqwni084r6i4qn": {
+      "match_url": "https://colatv777.live/truc-tiep/club-america-nu-vs-monterrey-nu-luc-0900-ngay-23-12-2026-vrqwni084r6i4qn",
+      "name": "Club America Nu vs Monterrey Nu",
+      "home_name": "Club America Nu",
+      "away_name": "Monterrey Nu",
+      "date": "23/12/2026",
+      "time": "09:00",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/golden-state-warriors-vs-dallas-mavericks-luc-1030-ngay-23-12-2026-vrqw9s9d3nmb47n": {
+      "match_url": "https://colatv777.live/truc-tiep/golden-state-warriors-vs-dallas-mavericks-luc-1030-ngay-23-12-2026-vrqw9s9d3nmb47n",
+      "name": "Golden State Warriors vs Dallas Mavericks",
+      "home_name": "Golden State Warriors",
+      "away_name": "Dallas Mavericks",
+      "date": "23/12/2026",
+      "time": "10:30",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/clb-madura-united-vs-persita-luc-1530-ngay-23-12-2026-m2q15izvl5jie76": {
+      "match_url": "https://colatv777.live/truc-tiep/clb-madura-united-vs-persita-luc-1530-ngay-23-12-2026-m2q15izvl5jie76",
+      "name": "Clb Madura United vs Persita",
+      "home_name": "Clb Madura United",
+      "away_name": "Persita",
+      "date": "23/12/2026",
+      "time": "15:30",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/melbourne-tigers-vs-cairns-taipans-luc-1600-ngay-23-12-2026-6975lsn92p5fgk2": {
+      "match_url": "https://colatv777.live/truc-tiep/melbourne-tigers-vs-cairns-taipans-luc-1600-ngay-23-12-2026-6975lsn92p5fgk2",
+      "name": "Melbourne Tigers vs Cairns Taipans",
+      "home_name": "Melbourne Tigers",
+      "away_name": "Cairns Taipans",
+      "date": "23/12/2026",
+      "time": "16:00",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/machida-vs-kashiwa-reysol-luc-1630-ngay-23-12-2026-wv78xi1d5wlsokr": {
+      "match_url": "https://colatv777.live/truc-tiep/machida-vs-kashiwa-reysol-luc-1630-ngay-23-12-2026-wv78xi1d5wlsokr",
+      "name": "Machida vs Kashiwa Reysol",
+      "home_name": "Machida",
+      "away_name": "Kashiwa Reysol",
+      "date": "23/12/2026",
+      "time": "16:30",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/sanfrecce-hiroshima-vs-gamba-osaka-luc-1630-ngay-23-12-2026-edq09i2pygvieqx": {
+      "match_url": "https://colatv777.live/truc-tiep/sanfrecce-hiroshima-vs-gamba-osaka-luc-1630-ngay-23-12-2026-edq09i2pygvieqx",
+      "name": "Sanfrecce Hiroshima vs Gamba Osaka",
+      "home_name": "Sanfrecce Hiroshima",
+      "away_name": "Gamba Osaka",
+      "date": "23/12/2026",
+      "time": "16:30",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    },
+    "https://colatv777.live/truc-tiep/shimizu-s-pulse-vs-kashima-antlers-luc-1700-ngay-23-12-2026-jek33imj5y9f9ko": {
+      "match_url": "https://colatv777.live/truc-tiep/shimizu-s-pulse-vs-kashima-antlers-luc-1700-ngay-23-12-2026-jek33imj5y9f9ko",
+      "name": "Shimizu S Pulse vs Kashima Antlers",
+      "home_name": "Shimizu S Pulse",
+      "away_name": "Kashima Antlers",
+      "date": "23/12/2026",
+      "time": "17:00",
+      "league": "",
+      "home_logo": "",
+      "away_logo": "",
+      "page_title": "503 Backend fetch failed",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL."
+      ]
+    }
+  },
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
