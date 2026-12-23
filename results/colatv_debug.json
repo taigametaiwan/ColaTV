@@ -1,6 +1,6 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-23T14:48:11.358730+07:00",
+  "generated_at_vietnam": "2026-12-23T22:43:17.757180+07:00",
   "summary": {
     "discovered_match_pages": 6,
     "metadata_pages_read": 6,
@@ -11,104 +11,110 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv777.live/truc-tiep/clb-madura-united-vs-persita-luc-1530-ngay-23-12-2026-m2q15izvl5jie76",
-      "https://colatv777.live/truc-tiep/melbourne-tigers-vs-cairns-taipans-luc-1600-ngay-23-12-2026-6975lsn92p5fgk2",
-      "https://colatv777.live/truc-tiep/machida-vs-kashiwa-reysol-luc-1630-ngay-23-12-2026-wv78xi1d5wlsokr",
-      "https://colatv777.live/truc-tiep/sanfrecce-hiroshima-vs-gamba-osaka-luc-1630-ngay-23-12-2026-edq09i2pygvieqx",
-      "https://colatv777.live/truc-tiep/shimizu-s-pulse-vs-kashima-antlers-luc-1700-ngay-23-12-2026-jek33imj5y9f9ko",
-      "https://colatv777.live/truc-tiep/yokohama-fc-vs-yokohama-f-marinos-luc-1700-ngay-23-12-2026-o07dnin63e0amkn"
+      "https://colatv777.live/truc-tiep/al-ahli-sc-vs-al-nassr-luc-2300-ngay-23-12-2026-l6kegirxn8muv75",
+      "https://colatv777.live/truc-tiep/fatih-karagumruk-vs-rizespor-luc-2100-ngay-23-12-2026-8lk2di3ovr8cz73",
+      "https://colatv777.live/truc-tiep/hajer-vs-dhamk-luc-2135-ngay-23-12-2026-j374oi0gjm5hgqo",
+      "https://colatv777.live/truc-tiep/kifisias-vs-kalamata-luc-2200-ngay-23-12-2026-jr7owiylvjrtgq0",
+      "https://colatv777.live/truc-tiep/el-masry-vs-el-gouna-luc-2200-ngay-23-12-2026-8lk2dir2mlohz73",
+      "https://colatv777.live/truc-tiep/ofi-crete-vs-asteras-tripolis-luc-2200-ngay-23-12-2026-ndkz6i28192sxq3"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv777.live/truc-tiep/clb-madura-united-vs-persita-luc-1530-ngay-23-12-2026-m2q15izvl5jie76": {
-      "match_url": "https://colatv777.live/truc-tiep/clb-madura-united-vs-persita-luc-1530-ngay-23-12-2026-m2q15izvl5jie76",
-      "name": "Clb Madura United vs Persita",
-      "home_name": "Clb Madura United",
-      "away_name": "Persita",
+    "https://colatv777.live/truc-tiep/al-ahli-sc-vs-al-nassr-luc-2300-ngay-23-12-2026-l6kegirxn8muv75": {
+      "match_url": "https://colatv777.live/truc-tiep/al-ahli-sc-vs-al-nassr-luc-2300-ngay-23-12-2026-l6kegirxn8muv75",
+      "name": "Al Ahli Sc vs Al Nassr",
+      "home_name": "Al Ahli Sc",
+      "away_name": "Al Nassr",
       "date": "23/12/2026",
-      "time": "15:30",
+      "time": "23:00",
       "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
+      "home_logo": "https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/melbourne-tigers-vs-cairns-taipans-luc-1600-ngay-23-12-2026-6975lsn92p5fgk2": {
-      "match_url": "https://colatv777.live/truc-tiep/melbourne-tigers-vs-cairns-taipans-luc-1600-ngay-23-12-2026-6975lsn92p5fgk2",
-      "name": "Melbourne Tigers vs Cairns Taipans",
-      "home_name": "Melbourne Tigers",
-      "away_name": "Cairns Taipans",
+    "https://colatv777.live/truc-tiep/fatih-karagumruk-vs-rizespor-luc-2100-ngay-23-12-2026-8lk2di3ovr8cz73": {
+      "match_url": "https://colatv777.live/truc-tiep/fatih-karagumruk-vs-rizespor-luc-2100-ngay-23-12-2026-8lk2di3ovr8cz73",
+      "name": "Fatih Karagumruk vs Rizespor",
+      "home_name": "Fatih Karagumruk",
+      "away_name": "Rizespor",
       "date": "23/12/2026",
-      "time": "16:00",
+      "time": "21:00",
       "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
+      "home_logo": "https://img.cltvap.cc/football/team/0d3eabc5ecaf407ef8dc5cae3840930d.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/be9dd7715b88e662d366df132c630f72.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/machida-vs-kashiwa-reysol-luc-1630-ngay-23-12-2026-wv78xi1d5wlsokr": {
-      "match_url": "https://colatv777.live/truc-tiep/machida-vs-kashiwa-reysol-luc-1630-ngay-23-12-2026-wv78xi1d5wlsokr",
-      "name": "Machida vs Kashiwa Reysol",
-      "home_name": "Machida",
-      "away_name": "Kashiwa Reysol",
+    "https://colatv777.live/truc-tiep/hajer-vs-dhamk-luc-2135-ngay-23-12-2026-j374oi0gjm5hgqo": {
+      "match_url": "https://colatv777.live/truc-tiep/hajer-vs-dhamk-luc-2135-ngay-23-12-2026-j374oi0gjm5hgqo",
+      "name": "Hajer vs Dhamk",
+      "home_name": "Hajer",
+      "away_name": "Dhamk",
       "date": "23/12/2026",
-      "time": "16:30",
+      "time": "21:35",
       "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
+      "home_logo": "https://img.cltvap.cc/football/team/cd395fd8e7ba7036a13ac241a0e090a5.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/5f0fa2c7f5502f43700281d32ee636d2.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/sanfrecce-hiroshima-vs-gamba-osaka-luc-1630-ngay-23-12-2026-edq09i2pygvieqx": {
-      "match_url": "https://colatv777.live/truc-tiep/sanfrecce-hiroshima-vs-gamba-osaka-luc-1630-ngay-23-12-2026-edq09i2pygvieqx",
-      "name": "Sanfrecce Hiroshima vs Gamba Osaka",
-      "home_name": "Sanfrecce Hiroshima",
-      "away_name": "Gamba Osaka",
+    "https://colatv777.live/truc-tiep/kifisias-vs-kalamata-luc-2200-ngay-23-12-2026-jr7owiylvjrtgq0": {
+      "match_url": "https://colatv777.live/truc-tiep/kifisias-vs-kalamata-luc-2200-ngay-23-12-2026-jr7owiylvjrtgq0",
+      "name": "Kifisias vs Kalamata",
+      "home_name": "Kifisias",
+      "away_name": "Kalamata",
       "date": "23/12/2026",
-      "time": "16:30",
+      "time": "22:00",
       "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
+      "home_logo": "https://img.cltvap.cc/football/team/0bbce158fb187362aefb912cefc731c4.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/e6850535fd540edcc6446d8e30518278.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/shimizu-s-pulse-vs-kashima-antlers-luc-1700-ngay-23-12-2026-jek33imj5y9f9ko": {
-      "match_url": "https://colatv777.live/truc-tiep/shimizu-s-pulse-vs-kashima-antlers-luc-1700-ngay-23-12-2026-jek33imj5y9f9ko",
-      "name": "Shimizu S Pulse vs Kashima Antlers",
-      "home_name": "Shimizu S Pulse",
-      "away_name": "Kashima Antlers",
+    "https://colatv777.live/truc-tiep/el-masry-vs-el-gouna-luc-2200-ngay-23-12-2026-8lk2dir2mlohz73": {
+      "match_url": "https://colatv777.live/truc-tiep/el-masry-vs-el-gouna-luc-2200-ngay-23-12-2026-8lk2dir2mlohz73",
+      "name": "El Masry vs El Gouna",
+      "home_name": "El Masry",
+      "away_name": "El Gouna",
       "date": "23/12/2026",
-      "time": "17:00",
+      "time": "22:00",
       "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
+      "home_logo": "https://img.cltvap.cc/football/team/1e724366f6bee2eb1e7dd707a3f7f671.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/35e665fa4086e183fda582249d625c2b.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/yokohama-fc-vs-yokohama-f-marinos-luc-1700-ngay-23-12-2026-o07dnin63e0amkn": {
-      "match_url": "https://colatv777.live/truc-tiep/yokohama-fc-vs-yokohama-f-marinos-luc-1700-ngay-23-12-2026-o07dnin63e0amkn",
-      "name": "Yokohama Fc vs Yokohama F Marinos",
-      "home_name": "Yokohama Fc",
-      "away_name": "Yokohama F Marinos",
+    "https://colatv777.live/truc-tiep/ofi-crete-vs-asteras-tripolis-luc-2200-ngay-23-12-2026-ndkz6i28192sxq3": {
+      "match_url": "https://colatv777.live/truc-tiep/ofi-crete-vs-asteras-tripolis-luc-2200-ngay-23-12-2026-ndkz6i28192sxq3",
+      "name": "Ofi Crete vs Asteras Tripolis",
+      "home_name": "Ofi Crete",
+      "away_name": "Asteras Tripolis",
       "date": "23/12/2026",
-      "time": "17:00",
+      "time": "22:00",
       "league": "",
-      "home_logo": "",
-      "away_logo": "",
-      "page_title": "503 Backend fetch failed",
+      "home_logo": "https://img.cltvap.cc/football/team/01d8746ddbb161bab93cb42dd8f1d1db.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/dbd8fbe82c9a39a85054bd7a2ac99b24.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL."
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     }
   },
