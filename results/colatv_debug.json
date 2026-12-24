@@ -1,6 +1,6 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-24T08:49:54.380294+07:00",
+  "generated_at_vietnam": "2026-12-24T15:43:33.800383+07:00",
   "summary": {
     "discovered_match_pages": 6,
     "metadata_pages_read": 6,
@@ -11,106 +11,106 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv777.live/truc-tiep/philadelphia-76ers-vs-houston-rockets-luc-0730-ngay-24-12-2026-zrknxs5yenrcwql",
-      "https://colatv777.live/truc-tiep/atlanta-hawks-vs-detroit-pistons-luc-0700-ngay-24-12-2026-ndqmrs3e8onhrkv",
-      "https://colatv777.live/truc-tiep/boston-celtics-vs-portland-trail-blazers-luc-0730-ngay-24-12-2026-ezk90sp2g52c1kn",
-      "https://colatv777.live/truc-tiep/new-orleans-pelicans-vs-oklahoma-city-thunder-luc-0800-ngay-24-12-2026-o17p8syw9pzhykj",
-      "https://colatv777.live/truc-tiep/phoenix-suns-vs-indiana-pacers-luc-0900-ngay-24-12-2026-jr7o9s3g1ddtg70",
-      "https://colatv777.live/truc-tiep/alajuelense-vs-cartagines-luc-0900-ngay-24-12-2026-vrqwni089mzb4qn"
+      "https://colatv777.live/truc-tiep/pusamania-borneo-fc-vs-arema-malang-luc-1530-ngay-24-12-2026-xvkjoi84jl4c879",
+      "https://colatv777.live/truc-tiep/adelaide-36ers-vs-perth-wildcats-luc-1500-ngay-24-12-2026-edq0esdj6rpaekx",
+      "https://colatv777.live/truc-tiep/busan-ktf-sonicboom-vs-anyang-kgc-luc-1700-ngay-24-12-2026-6975lsnpgrxcgk2",
+      "https://colatv777.live/truc-tiep/kcc-egis-vs-wonju-dongbu-promy-luc-1700-ngay-24-12-2026-oj7x6szgxn1c47g",
+      "https://colatv777.live/truc-tiep/gaziantep-buyuksehir-belediyesi-vs-balikesirspor-luc-1700-ngay-24-12-2026-oj7x9imw8nlt47g",
+      "https://colatv777.live/truc-tiep/cau-lac-bo-the-thao-baku-vs-gabriel-fc-luc-1700-ngay-24-12-2026-8lk2dire21zuz73"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv777.live/truc-tiep/philadelphia-76ers-vs-houston-rockets-luc-0730-ngay-24-12-2026-zrknxs5yenrcwql": {
-      "match_url": "https://colatv777.live/truc-tiep/philadelphia-76ers-vs-houston-rockets-luc-0730-ngay-24-12-2026-zrknxs5yenrcwql",
-      "name": "Philadelphia 76Ers vs Houston Rockets",
-      "home_name": "Philadelphia 76Ers",
-      "away_name": "Houston Rockets",
+    "https://colatv777.live/truc-tiep/pusamania-borneo-fc-vs-arema-malang-luc-1530-ngay-24-12-2026-xvkjoi84jl4c879": {
+      "match_url": "https://colatv777.live/truc-tiep/pusamania-borneo-fc-vs-arema-malang-luc-1530-ngay-24-12-2026-xvkjoi84jl4c879",
+      "name": "Pusamania Borneo Fc vs Arema Malang",
+      "home_name": "Pusamania Borneo Fc",
+      "away_name": "Arema Malang",
       "date": "24/12/2026",
-      "time": "07:30",
+      "time": "15:30",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/bcfe797437f18526ff4e62177021f638.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/55cba4a142146e2cdc317d21eb4daf76.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/atlanta-hawks-vs-detroit-pistons-luc-0700-ngay-24-12-2026-ndqmrs3e8onhrkv": {
-      "match_url": "https://colatv777.live/truc-tiep/atlanta-hawks-vs-detroit-pistons-luc-0700-ngay-24-12-2026-ndqmrs3e8onhrkv",
-      "name": "Atlanta Hawks vs Detroit Pistons",
-      "home_name": "Atlanta Hawks",
-      "away_name": "Detroit Pistons",
+    "https://colatv777.live/truc-tiep/adelaide-36ers-vs-perth-wildcats-luc-1500-ngay-24-12-2026-edq0esdj6rpaekx": {
+      "match_url": "https://colatv777.live/truc-tiep/adelaide-36ers-vs-perth-wildcats-luc-1500-ngay-24-12-2026-edq0esdj6rpaekx",
+      "name": "Adelaide 36Ers vs Perth Wildcats",
+      "home_name": "Adelaide 36Ers",
+      "away_name": "Perth Wildcats",
       "date": "24/12/2026",
-      "time": "07:00",
+      "time": "15:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/3f82122a48e98eaccc5e71307eba801a.png!w80",
+      "home_logo": "https://img.cltvap.cc/basketball/team/af9d0a8374fb9658485eadbe1e224f4c.png!w80",
+      "away_logo": "https://img.cltvap.cc/basketball/team/b967348890e26c5ca68f7d26392f5984.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/boston-celtics-vs-portland-trail-blazers-luc-0730-ngay-24-12-2026-ezk90sp2g52c1kn": {
-      "match_url": "https://colatv777.live/truc-tiep/boston-celtics-vs-portland-trail-blazers-luc-0730-ngay-24-12-2026-ezk90sp2g52c1kn",
-      "name": "Boston Celtics vs Portland Trail Blazers",
-      "home_name": "Boston Celtics",
-      "away_name": "Portland Trail Blazers",
+    "https://colatv777.live/truc-tiep/busan-ktf-sonicboom-vs-anyang-kgc-luc-1700-ngay-24-12-2026-6975lsnpgrxcgk2": {
+      "match_url": "https://colatv777.live/truc-tiep/busan-ktf-sonicboom-vs-anyang-kgc-luc-1700-ngay-24-12-2026-6975lsnpgrxcgk2",
+      "name": "Busan Ktf Sonicboom vs Anyang Kgc",
+      "home_name": "Busan Ktf Sonicboom",
+      "away_name": "Anyang Kgc",
       "date": "24/12/2026",
-      "time": "07:30",
+      "time": "17:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/4512175b1415f69816e816160093bcc0.png!w80",
+      "home_logo": "https://img.cltvap.cc/basketball/team/624b1a84ff50919f44835640108bdd42.png!w80",
+      "away_logo": "https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/new-orleans-pelicans-vs-oklahoma-city-thunder-luc-0800-ngay-24-12-2026-o17p8syw9pzhykj": {
-      "match_url": "https://colatv777.live/truc-tiep/new-orleans-pelicans-vs-oklahoma-city-thunder-luc-0800-ngay-24-12-2026-o17p8syw9pzhykj",
-      "name": "New Orleans Pelicans vs Oklahoma City Thunder",
-      "home_name": "New Orleans Pelicans",
-      "away_name": "Oklahoma City Thunder",
+    "https://colatv777.live/truc-tiep/kcc-egis-vs-wonju-dongbu-promy-luc-1700-ngay-24-12-2026-oj7x6szgxn1c47g": {
+      "match_url": "https://colatv777.live/truc-tiep/kcc-egis-vs-wonju-dongbu-promy-luc-1700-ngay-24-12-2026-oj7x6szgxn1c47g",
+      "name": "Kcc Egis vs Wonju Dongbu Promy",
+      "home_name": "Kcc Egis",
+      "away_name": "Wonju Dongbu Promy",
       "date": "24/12/2026",
-      "time": "08:00",
+      "time": "17:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/319e03be75fee4098a83b1d0e01940b7.png!w80",
+      "home_logo": "https://img.cltvap.cc/basketball/team/0add24fc964de3ea25e83417aa301f81.png!w80",
+      "away_logo": "https://img.cltvap.cc/basketball/team/e94f441698752284a7b2f6c37ea3aee6.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/phoenix-suns-vs-indiana-pacers-luc-0900-ngay-24-12-2026-jr7o9s3g1ddtg70": {
-      "match_url": "https://colatv777.live/truc-tiep/phoenix-suns-vs-indiana-pacers-luc-0900-ngay-24-12-2026-jr7o9s3g1ddtg70",
-      "name": "Phoenix Suns vs Indiana Pacers",
-      "home_name": "Phoenix Suns",
-      "away_name": "Indiana Pacers",
+    "https://colatv777.live/truc-tiep/gaziantep-buyuksehir-belediyesi-vs-balikesirspor-luc-1700-ngay-24-12-2026-oj7x9imw8nlt47g": {
+      "match_url": "https://colatv777.live/truc-tiep/gaziantep-buyuksehir-belediyesi-vs-balikesirspor-luc-1700-ngay-24-12-2026-oj7x9imw8nlt47g",
+      "name": "Gaziantep Buyuksehir Belediyesi vs Balikesirspor",
+      "home_name": "Gaziantep Buyuksehir Belediyesi",
+      "away_name": "Balikesirspor",
       "date": "24/12/2026",
-      "time": "09:00",
+      "time": "17:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/6f313b682482799762cf60dbc30dbfae.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/1d590fbc66db477bb5cb14304cd00c84.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/42172df81aac29598033e178d44787fc.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/alajuelense-vs-cartagines-luc-0900-ngay-24-12-2026-vrqwni089mzb4qn": {
-      "match_url": "https://colatv777.live/truc-tiep/alajuelense-vs-cartagines-luc-0900-ngay-24-12-2026-vrqwni089mzb4qn",
-      "name": "Alajuelense vs Cartagines",
-      "home_name": "Alajuelense",
-      "away_name": "Cartagines",
+    "https://colatv777.live/truc-tiep/cau-lac-bo-the-thao-baku-vs-gabriel-fc-luc-1700-ngay-24-12-2026-8lk2dire21zuz73": {
+      "match_url": "https://colatv777.live/truc-tiep/cau-lac-bo-the-thao-baku-vs-gabriel-fc-luc-1700-ngay-24-12-2026-8lk2dire21zuz73",
+      "name": "Cau Lac Bo The Thao Baku vs Gabriel Fc",
+      "home_name": "Cau Lac Bo The Thao Baku",
+      "away_name": "Gabriel Fc",
       "date": "24/12/2026",
-      "time": "09:00",
+      "time": "17:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/afd11580da1ff691b68dcb564d9d10e5.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/e7fcb477b12cf7fa73ebaa19d43cad23.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
