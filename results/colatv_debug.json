@@ -1,6 +1,6 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-25T08:44:14.364030+07:00",
+  "generated_at_vietnam": "2026-12-25T15:54:29.891675+07:00",
   "summary": {
     "discovered_match_pages": 6,
     "metadata_pages_read": 6,
@@ -11,66 +11,18 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv777.live/truc-tiep/goyang-carrot-jumpers-vs-mobis-phoebus-luc-1200-ngay-25-12-2026-m2q19sryz2muek6",
-      "https://colatv777.live/truc-tiep/lg-sakers-vs-incheon-luc-1200-ngay-25-12-2026-wv784sx4vjlboqr",
-      "https://colatv777.live/truc-tiep/wofoo-tai-po-vs-eastern-aa-luc-1400-ngay-25-12-2026-ndqmli9xj42hrkv",
-      "https://colatv777.live/truc-tiep/seoul-knights-vs-seoul-samsung-thunders-luc-1430-ngay-25-12-2026-ezk90sp2x94f1kn",
-      "https://colatv777.live/truc-tiep/sydney-vs-illawarra-hawks-luc-1530-ngay-25-12-2026-34kgps189lnheko",
-      "https://colatv777.live/truc-tiep/ayeyawady-vs-son-vuong-luc-1600-ngay-25-12-2026-j374oi0pyzotgqo"
+      "https://colatv888.live/truc-tiep/seoul-knights-vs-seoul-samsung-thunders-luc-1430-ngay-25-12-2026-ezk90sp2x94f1kn",
+      "https://colatv888.live/truc-tiep/sydney-vs-illawarra-hawks-luc-1530-ngay-25-12-2026-34kgps189lnheko",
+      "https://colatv888.live/truc-tiep/ayeyawady-vs-shan-united-luc-1600-ngay-25-12-2026-j374oi0pyzotgqo",
+      "https://colatv888.live/truc-tiep/clb-zaqatala-vs-shahdagh-qusar-luc-1700-ngay-25-12-2026-63kv9igdy9ycx7e",
+      "https://colatv888.live/truc-tiep/clb-ai-shorta-vs-clb-al-quwa-al-jawiya-luc-1800-ngay-25-12-2026-zrkn6i4zpp0fwql",
+      "https://colatv888.live/truc-tiep/shanghai-vs-shandong-hi-speed-luc-1835-ngay-25-12-2026-zrknxs5xl3nfwql"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv777.live/truc-tiep/goyang-carrot-jumpers-vs-mobis-phoebus-luc-1200-ngay-25-12-2026-m2q19sryz2muek6": {
-      "match_url": "https://colatv777.live/truc-tiep/goyang-carrot-jumpers-vs-mobis-phoebus-luc-1200-ngay-25-12-2026-m2q19sryz2muek6",
-      "name": "Goyang Carrot Jumpers vs Mobis Phoebus",
-      "home_name": "Goyang Carrot Jumpers",
-      "away_name": "Mobis Phoebus",
-      "date": "25/12/2026",
-      "time": "12:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/8e93da8386dc5b378446762993400ca7.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/lg-sakers-vs-incheon-luc-1200-ngay-25-12-2026-wv784sx4vjlboqr": {
-      "match_url": "https://colatv777.live/truc-tiep/lg-sakers-vs-incheon-luc-1200-ngay-25-12-2026-wv784sx4vjlboqr",
-      "name": "Lg Sakers vs Incheon",
-      "home_name": "Lg Sakers",
-      "away_name": "Incheon",
-      "date": "25/12/2026",
-      "time": "12:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/b3a61f88692a8a3836f3b93ba65b98da.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/64656d413393bbf84730b123a43cb876.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/wofoo-tai-po-vs-eastern-aa-luc-1400-ngay-25-12-2026-ndqmli9xj42hrkv": {
-      "match_url": "https://colatv777.live/truc-tiep/wofoo-tai-po-vs-eastern-aa-luc-1400-ngay-25-12-2026-ndqmli9xj42hrkv",
-      "name": "Wofoo Tai Po vs Eastern Aa",
-      "home_name": "Wofoo Tai Po",
-      "away_name": "Eastern Aa",
-      "date": "25/12/2026",
-      "time": "14:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/df5e92ce4493d63214e8036ad15c1915.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/9f0f544c0746d8090d6908ee8b45cf93.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv777.live/truc-tiep/seoul-knights-vs-seoul-samsung-thunders-luc-1430-ngay-25-12-2026-ezk90sp2x94f1kn": {
-      "match_url": "https://colatv777.live/truc-tiep/seoul-knights-vs-seoul-samsung-thunders-luc-1430-ngay-25-12-2026-ezk90sp2x94f1kn",
+    "https://colatv888.live/truc-tiep/seoul-knights-vs-seoul-samsung-thunders-luc-1430-ngay-25-12-2026-ezk90sp2x94f1kn": {
+      "match_url": "https://colatv888.live/truc-tiep/seoul-knights-vs-seoul-samsung-thunders-luc-1430-ngay-25-12-2026-ezk90sp2x94f1kn",
       "name": "Seoul Knights vs Seoul Samsung Thunders",
       "home_name": "Seoul Knights",
       "away_name": "Seoul Samsung Thunders",
@@ -85,8 +37,8 @@
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/sydney-vs-illawarra-hawks-luc-1530-ngay-25-12-2026-34kgps189lnheko": {
-      "match_url": "https://colatv777.live/truc-tiep/sydney-vs-illawarra-hawks-luc-1530-ngay-25-12-2026-34kgps189lnheko",
+    "https://colatv888.live/truc-tiep/sydney-vs-illawarra-hawks-luc-1530-ngay-25-12-2026-34kgps189lnheko": {
+      "match_url": "https://colatv888.live/truc-tiep/sydney-vs-illawarra-hawks-luc-1530-ngay-25-12-2026-34kgps189lnheko",
       "name": "Sydney vs Illawarra Hawks",
       "home_name": "Sydney",
       "away_name": "Illawarra Hawks",
@@ -101,16 +53,64 @@
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv777.live/truc-tiep/ayeyawady-vs-son-vuong-luc-1600-ngay-25-12-2026-j374oi0pyzotgqo": {
-      "match_url": "https://colatv777.live/truc-tiep/ayeyawady-vs-son-vuong-luc-1600-ngay-25-12-2026-j374oi0pyzotgqo",
-      "name": "Ayeyawady vs Son Vuong",
+    "https://colatv888.live/truc-tiep/ayeyawady-vs-shan-united-luc-1600-ngay-25-12-2026-j374oi0pyzotgqo": {
+      "match_url": "https://colatv888.live/truc-tiep/ayeyawady-vs-shan-united-luc-1600-ngay-25-12-2026-j374oi0pyzotgqo",
+      "name": "Ayeyawady vs Shan United",
       "home_name": "Ayeyawady",
-      "away_name": "Son Vuong",
+      "away_name": "Shan United",
       "date": "25/12/2026",
       "time": "16:00",
       "league": "",
       "home_logo": "https://img.cltvap.cc/football/team/0fa22db02182e418b4982b5be594bdf9.png!w80",
       "away_logo": "https://img.cltvap.cc/football/team/81591ca25d2179a9877ec9c24bbe59e3.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv888.live/truc-tiep/clb-zaqatala-vs-shahdagh-qusar-luc-1700-ngay-25-12-2026-63kv9igdy9ycx7e": {
+      "match_url": "https://colatv888.live/truc-tiep/clb-zaqatala-vs-shahdagh-qusar-luc-1700-ngay-25-12-2026-63kv9igdy9ycx7e",
+      "name": "Clb Zaqatala vs Shahdagh Qusar",
+      "home_name": "Clb Zaqatala",
+      "away_name": "Shahdagh Qusar",
+      "date": "25/12/2026",
+      "time": "17:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/62df271d4693324655e258e10b20b913.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/7825be2d4af7efb1b1abda2ec02f4ead.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv888.live/truc-tiep/clb-ai-shorta-vs-clb-al-quwa-al-jawiya-luc-1800-ngay-25-12-2026-zrkn6i4zpp0fwql": {
+      "match_url": "https://colatv888.live/truc-tiep/clb-ai-shorta-vs-clb-al-quwa-al-jawiya-luc-1800-ngay-25-12-2026-zrkn6i4zpp0fwql",
+      "name": "Clb Ai Shorta vs Clb Al Quwa Al Jawiya",
+      "home_name": "Clb Ai Shorta",
+      "away_name": "Clb Al Quwa Al Jawiya",
+      "date": "25/12/2026",
+      "time": "18:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/24cb68778b46e3795fa58ad593e98b5d.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/27e1bfe40810453c59c7cd66fffd2418.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv888.live/truc-tiep/shanghai-vs-shandong-hi-speed-luc-1835-ngay-25-12-2026-zrknxs5xl3nfwql": {
+      "match_url": "https://colatv888.live/truc-tiep/shanghai-vs-shandong-hi-speed-luc-1835-ngay-25-12-2026-zrknxs5xl3nfwql",
+      "name": "Shanghai vs Shandong Hi Speed",
+      "home_name": "Shanghai",
+      "away_name": "Shandong Hi Speed",
+      "date": "25/12/2026",
+      "time": "18:35",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/basketball/team/1125281dafbf06dad029825221e83d5a.png!w80",
+      "away_logo": "https://img.cltvap.cc/basketball/team/fd94971d5354c254a48249ad402cfb92.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
