@@ -1,6 +1,6 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-26T08:41:58.656009+07:00",
+  "generated_at_vietnam": "2026-12-26T15:32:06.662528+07:00",
   "summary": {
     "discovered_match_pages": 6,
     "metadata_pages_read": 6,
@@ -11,58 +11,42 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv888.live/truc-tiep/minnesota-timberwolves-vs-oklahoma-city-thunder-luc-0800-ngay-26-12-2026-o17p8sywn0xuykj",
-      "https://colatv888.live/truc-tiep/golden-state-warriors-vs-denver-nuggets-luc-1030-ngay-26-12-2026-zrknxs5y3mwcwql",
-      "https://colatv888.live/truc-tiep/wonju-dongbu-promy-vs-anyang-kgc-luc-1200-ngay-26-12-2026-527rjswdnoru4ke",
+      "https://colatv888.live/truc-tiep/bali-united-vs-persebaya-luc-1530-ngay-26-12-2026-oj7x9ix5py1c47g",
+      "https://colatv888.live/truc-tiep/malut-united-vs-dewa-united-fc-luc-1530-ngay-26-12-2026-vmqy9iv43rjtgk9",
       "https://colatv888.live/truc-tiep/lee-man-vs-kowloon-city-luc-1400-ngay-26-12-2026-j374oi41n80cgqo",
       "https://colatv888.live/truc-tiep/busan-ktf-sonicboom-vs-kcc-egis-luc-1430-ngay-26-12-2026-edq0esdrl5vaekx",
-      "https://colatv888.live/truc-tiep/tasmania-jacknguoi-nhay-vs-south-east-melbourne-luc-1530-ngay-26-12-2026-wv784sx9o4pfoqr"
+      "https://colatv888.live/truc-tiep/tasmania-jacknguoi-nhay-vs-south-east-melbourne-luc-1530-ngay-26-12-2026-wv784sx9o4pfoqr",
+      "https://colatv888.live/truc-tiep/western-sydney-vs-newcastle-jets-luc-1540-ngay-26-12-2026-ndqmliwex3zhrkv"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv888.live/truc-tiep/minnesota-timberwolves-vs-oklahoma-city-thunder-luc-0800-ngay-26-12-2026-o17p8sywn0xuykj": {
-      "match_url": "https://colatv888.live/truc-tiep/minnesota-timberwolves-vs-oklahoma-city-thunder-luc-0800-ngay-26-12-2026-o17p8sywn0xuykj",
-      "name": "Minnesota Timberwolves vs Oklahoma City Thunder",
-      "home_name": "Minnesota Timberwolves",
-      "away_name": "Oklahoma City Thunder",
+    "https://colatv888.live/truc-tiep/bali-united-vs-persebaya-luc-1530-ngay-26-12-2026-oj7x9ix5py1c47g": {
+      "match_url": "https://colatv888.live/truc-tiep/bali-united-vs-persebaya-luc-1530-ngay-26-12-2026-oj7x9ix5py1c47g",
+      "name": "Bali United vs Persebaya",
+      "home_name": "Bali United",
+      "away_name": "Persebaya",
       "date": "26/12/2026",
-      "time": "08:00",
+      "time": "15:30",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/319e03be75fee4098a83b1d0e01940b7.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/09fe2ecf88f68970da755f8655d5da8a.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/66307444901ddb38c881129b7ea0105e.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv888.live/truc-tiep/golden-state-warriors-vs-denver-nuggets-luc-1030-ngay-26-12-2026-zrknxs5y3mwcwql": {
-      "match_url": "https://colatv888.live/truc-tiep/golden-state-warriors-vs-denver-nuggets-luc-1030-ngay-26-12-2026-zrknxs5y3mwcwql",
-      "name": "Golden State Warriors vs Denver Nuggets",
-      "home_name": "Golden State Warriors",
-      "away_name": "Denver Nuggets",
+    "https://colatv888.live/truc-tiep/malut-united-vs-dewa-united-fc-luc-1530-ngay-26-12-2026-vmqy9iv43rjtgk9": {
+      "match_url": "https://colatv888.live/truc-tiep/malut-united-vs-dewa-united-fc-luc-1530-ngay-26-12-2026-vmqy9iv43rjtgk9",
+      "name": "Malut United vs Dewa United Fc",
+      "home_name": "Malut United",
+      "away_name": "Dewa United Fc",
       "date": "26/12/2026",
-      "time": "10:30",
+      "time": "15:30",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv888.live/truc-tiep/wonju-dongbu-promy-vs-anyang-kgc-luc-1200-ngay-26-12-2026-527rjswdnoru4ke": {
-      "match_url": "https://colatv888.live/truc-tiep/wonju-dongbu-promy-vs-anyang-kgc-luc-1200-ngay-26-12-2026-527rjswdnoru4ke",
-      "name": "Wonju Dongbu Promy vs Anyang Kgc",
-      "home_name": "Wonju Dongbu Promy",
-      "away_name": "Anyang Kgc",
-      "date": "26/12/2026",
-      "time": "12:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/e94f441698752284a7b2f6c37ea3aee6.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",
+      "home_logo": "https://img.cltvap.cc/football/team/2a0ed6cd242323e53d426715a55aedc0.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/76db1148a0e8a7c8e98ab05814cab691.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
@@ -111,6 +95,22 @@
       "league": "",
       "home_logo": "https://img.cltvap.cc/basketball/team/5bb229debebf925ddf93351301f54b40.png!w80",
       "away_logo": "https://img.cltvap.cc/basketball/team/fb957ad093d309e8c337aeb83ebe7857.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv888.live/truc-tiep/western-sydney-vs-newcastle-jets-luc-1540-ngay-26-12-2026-ndqmliwex3zhrkv": {
+      "match_url": "https://colatv888.live/truc-tiep/western-sydney-vs-newcastle-jets-luc-1540-ngay-26-12-2026-ndqmliwex3zhrkv",
+      "name": "Western Sydney vs Newcastle Jets",
+      "home_name": "Western Sydney",
+      "away_name": "Newcastle Jets",
+      "date": "26/12/2026",
+      "time": "15:40",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/65ad5821ea90c2eb91c4c159c6e62745.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/cb7c21cdf0ae82e8a97065118f89f816.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
