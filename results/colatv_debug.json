@@ -1,9 +1,9 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-29T03:45:41.905177+07:00",
+  "generated_at_vietnam": "2026-12-29T10:37:42.450721+07:00",
   "summary": {
-    "discovered_match_pages": 12,
-    "metadata_pages_read": 12,
+    "discovered_match_pages": 6,
+    "metadata_pages_read": 6,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
@@ -11,54 +11,16 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv888.live/truc-tiep/porto-vs-clb-nacional-luc-0345-ngay-29-12-2026-o07dni590vycmkn",
-      "https://colatv888.live/truc-tiep/toronto-raptors-vs-new-orleans-pelicans-luc-0730-ngay-29-12-2026-jr7o9s3g1zdcg70",
       "https://colatv888.live/truc-tiep/doi-bong-ro-boston-celtics-vs-cleveland-cavaliers-luc-0800-ngay-29-12-2026-9gkl6s6xrnncmkx",
       "https://colatv888.live/truc-tiep/phoenix-suns-vs-golden-state-warriors-luc-0900-ngay-29-12-2026-ndkzysnpjxrcx73",
       "https://colatv888.live/truc-tiep/denver-nuggets-vs-minnesota-timberwolves-luc-1030-ngay-29-12-2026-527rjswdljmf4ke",
-      "https://colatv888.live/truc-tiep/melbourne-victory-nu-vs-wellington-phoenix-women-luc-1215-ngay-29-12-2026-ndqmliwr9v4trkv",
       "https://colatv888.live/truc-tiep/sydney-vs-melbourne-tigers-luc-1530-ngay-29-12-2026-o17p8syg5gwcykj",
       "https://colatv888.live/truc-tiep/melbourne-victory-vs-wellington-phoenix-luc-1545-ngay-29-12-2026-jr7owipg6rpigq0",
-      "https://colatv888.live/truc-tiep/anyang-kgc-vs-lg-sakers-luc-1700-ngay-29-12-2026-vrqw9s9d4mdt47n",
-      "https://colatv888.live/truc-tiep/jiangsu-kendiya-vs-xinjiang-yilite-luc-1835-ngay-29-12-2026-63kvlsoyj21bx7e",
-      "https://colatv888.live/truc-tiep/shenzhen-vs-ningbo-tingwo-luc-1835-ngay-29-12-2026-8lk2ys62oy2uz73",
-      "https://colatv888.live/truc-tiep/al-bukayriyah-vs-al-najma-luc-1925-ngay-29-12-2026-xvkjoi8w4pzh879"
+      "https://colatv888.live/truc-tiep/anyang-kgc-vs-lg-sakers-luc-1700-ngay-29-12-2026-vrqw9s9d4mdt47n"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv888.live/truc-tiep/porto-vs-clb-nacional-luc-0345-ngay-29-12-2026-o07dni590vycmkn": {
-      "match_url": "https://colatv888.live/truc-tiep/porto-vs-clb-nacional-luc-0345-ngay-29-12-2026-o07dni590vycmkn",
-      "name": "Porto vs Clb Nacional",
-      "home_name": "Porto",
-      "away_name": "Clb Nacional",
-      "date": "29/12/2026",
-      "time": "03:45",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/783ce34336f24424a273c5c2403a3cb1.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv888.live/truc-tiep/toronto-raptors-vs-new-orleans-pelicans-luc-0730-ngay-29-12-2026-jr7o9s3g1zdcg70": {
-      "match_url": "https://colatv888.live/truc-tiep/toronto-raptors-vs-new-orleans-pelicans-luc-0730-ngay-29-12-2026-jr7o9s3g1zdcg70",
-      "name": "Toronto Raptors vs New Orleans Pelicans",
-      "home_name": "Toronto Raptors",
-      "away_name": "New Orleans Pelicans",
-      "date": "29/12/2026",
-      "time": "07:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
     "https://colatv888.live/truc-tiep/doi-bong-ro-boston-celtics-vs-cleveland-cavaliers-luc-0800-ngay-29-12-2026-9gkl6s6xrnncmkx": {
       "match_url": "https://colatv888.live/truc-tiep/doi-bong-ro-boston-celtics-vs-cleveland-cavaliers-luc-0800-ngay-29-12-2026-9gkl6s6xrnncmkx",
       "name": "Doi Bong Ro Boston Celtics vs Cleveland Cavaliers",
@@ -107,22 +69,6 @@
         "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
       ]
     },
-    "https://colatv888.live/truc-tiep/melbourne-victory-nu-vs-wellington-phoenix-women-luc-1215-ngay-29-12-2026-ndqmliwr9v4trkv": {
-      "match_url": "https://colatv888.live/truc-tiep/melbourne-victory-nu-vs-wellington-phoenix-women-luc-1215-ngay-29-12-2026-ndqmliwr9v4trkv",
-      "name": "Melbourne Victory Nu vs Wellington Phoenix Women",
-      "home_name": "Melbourne Victory Nu",
-      "away_name": "Wellington Phoenix Women",
-      "date": "29/12/2026",
-      "time": "12:15",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/9404836370542c222032ecea12e9b641.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/c548bc71feff7cc3f6da3184d0f8da14.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
     "https://colatv888.live/truc-tiep/sydney-vs-melbourne-tigers-luc-1530-ngay-29-12-2026-o17p8syg5gwcykj": {
       "match_url": "https://colatv888.live/truc-tiep/sydney-vs-melbourne-tigers-luc-1530-ngay-29-12-2026-o17p8syg5gwcykj",
       "name": "Sydney vs Melbourne Tigers",
@@ -165,54 +111,6 @@
       "league": "",
       "home_logo": "https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",
       "away_logo": "https://img.cltvap.cc/basketball/team/b3a61f88692a8a3836f3b93ba65b98da.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv888.live/truc-tiep/jiangsu-kendiya-vs-xinjiang-yilite-luc-1835-ngay-29-12-2026-63kvlsoyj21bx7e": {
-      "match_url": "https://colatv888.live/truc-tiep/jiangsu-kendiya-vs-xinjiang-yilite-luc-1835-ngay-29-12-2026-63kvlsoyj21bx7e",
-      "name": "Jiangsu Kendiya vs Xinjiang Yilite",
-      "home_name": "Jiangsu Kendiya",
-      "away_name": "Xinjiang Yilite",
-      "date": "29/12/2026",
-      "time": "18:35",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/b25897e323bba837824c2d7fead03826.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/b54ffedd1c9a80374581bb3d7096dba6.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv888.live/truc-tiep/shenzhen-vs-ningbo-tingwo-luc-1835-ngay-29-12-2026-8lk2ys62oy2uz73": {
-      "match_url": "https://colatv888.live/truc-tiep/shenzhen-vs-ningbo-tingwo-luc-1835-ngay-29-12-2026-8lk2ys62oy2uz73",
-      "name": "Shenzhen vs Ningbo Tingwo",
-      "home_name": "Shenzhen",
-      "away_name": "Ningbo Tingwo",
-      "date": "29/12/2026",
-      "time": "18:35",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/fb44eee02df789207dee98898982cc16.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/9b17d2feb1397b99fa0530fba4c7385b.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv888.live/truc-tiep/al-bukayriyah-vs-al-najma-luc-1925-ngay-29-12-2026-xvkjoi8w4pzh879": {
-      "match_url": "https://colatv888.live/truc-tiep/al-bukayriyah-vs-al-najma-luc-1925-ngay-29-12-2026-xvkjoi8w4pzh879",
-      "name": "Al Bukayriyah vs Al Najma",
-      "home_name": "Al Bukayriyah",
-      "away_name": "Al Najma",
-      "date": "29/12/2026",
-      "time": "19:25",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/608b8974ad512df1293585825bef3cee.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/fde877e452f79f75955ad4e4f326c654.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
