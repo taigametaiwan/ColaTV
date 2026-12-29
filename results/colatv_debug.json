@@ -1,123 +1,19 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-29T10:37:42.450721+07:00",
+  "generated_at_vietnam": "2026-12-29T18:39:05.518657+07:00",
   "summary": {
-    "discovered_match_pages": 6,
-    "metadata_pages_read": 6,
+    "discovered_match_pages": 0,
+    "metadata_pages_read": 0,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [
-      "https://colatv888.live/truc-tiep/doi-bong-ro-boston-celtics-vs-cleveland-cavaliers-luc-0800-ngay-29-12-2026-9gkl6s6xrnncmkx",
-      "https://colatv888.live/truc-tiep/phoenix-suns-vs-golden-state-warriors-luc-0900-ngay-29-12-2026-ndkzysnpjxrcx73",
-      "https://colatv888.live/truc-tiep/denver-nuggets-vs-minnesota-timberwolves-luc-1030-ngay-29-12-2026-527rjswdljmf4ke",
-      "https://colatv888.live/truc-tiep/sydney-vs-melbourne-tigers-luc-1530-ngay-29-12-2026-o17p8syg5gwcykj",
-      "https://colatv888.live/truc-tiep/melbourne-victory-vs-wellington-phoenix-luc-1545-ngay-29-12-2026-jr7owipg6rpigq0",
-      "https://colatv888.live/truc-tiep/anyang-kgc-vs-lg-sakers-luc-1700-ngay-29-12-2026-vrqw9s9d4mdt47n"
-    ],
+    "match_urls": [],
     "errors": {}
   },
-  "matches": {
-    "https://colatv888.live/truc-tiep/doi-bong-ro-boston-celtics-vs-cleveland-cavaliers-luc-0800-ngay-29-12-2026-9gkl6s6xrnncmkx": {
-      "match_url": "https://colatv888.live/truc-tiep/doi-bong-ro-boston-celtics-vs-cleveland-cavaliers-luc-0800-ngay-29-12-2026-9gkl6s6xrnncmkx",
-      "name": "Doi Bong Ro Boston Celtics vs Cleveland Cavaliers",
-      "home_name": "Doi Bong Ro Boston Celtics",
-      "away_name": "Cleveland Cavaliers",
-      "date": "29/12/2026",
-      "time": "08:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv888.live/truc-tiep/phoenix-suns-vs-golden-state-warriors-luc-0900-ngay-29-12-2026-ndkzysnpjxrcx73": {
-      "match_url": "https://colatv888.live/truc-tiep/phoenix-suns-vs-golden-state-warriors-luc-0900-ngay-29-12-2026-ndkzysnpjxrcx73",
-      "name": "Phoenix Suns vs Golden State Warriors",
-      "home_name": "Phoenix Suns",
-      "away_name": "Golden State Warriors",
-      "date": "29/12/2026",
-      "time": "09:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv888.live/truc-tiep/denver-nuggets-vs-minnesota-timberwolves-luc-1030-ngay-29-12-2026-527rjswdljmf4ke": {
-      "match_url": "https://colatv888.live/truc-tiep/denver-nuggets-vs-minnesota-timberwolves-luc-1030-ngay-29-12-2026-527rjswdljmf4ke",
-      "name": "Denver Nuggets vs Minnesota Timberwolves",
-      "home_name": "Denver Nuggets",
-      "away_name": "Minnesota Timberwolves",
-      "date": "29/12/2026",
-      "time": "10:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv888.live/truc-tiep/sydney-vs-melbourne-tigers-luc-1530-ngay-29-12-2026-o17p8syg5gwcykj": {
-      "match_url": "https://colatv888.live/truc-tiep/sydney-vs-melbourne-tigers-luc-1530-ngay-29-12-2026-o17p8syg5gwcykj",
-      "name": "Sydney vs Melbourne Tigers",
-      "home_name": "Sydney",
-      "away_name": "Melbourne Tigers",
-      "date": "29/12/2026",
-      "time": "15:30",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/eba4bbba15054de591179e0001ab718b.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/1378fd08dd9c93b8b32faec38114cc24.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv888.live/truc-tiep/melbourne-victory-vs-wellington-phoenix-luc-1545-ngay-29-12-2026-jr7owipg6rpigq0": {
-      "match_url": "https://colatv888.live/truc-tiep/melbourne-victory-vs-wellington-phoenix-luc-1545-ngay-29-12-2026-jr7owipg6rpigq0",
-      "name": "Melbourne Victory vs Wellington Phoenix",
-      "home_name": "Melbourne Victory",
-      "away_name": "Wellington Phoenix",
-      "date": "29/12/2026",
-      "time": "15:45",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/04230721124ae33d7fb527413b54106f.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/1162efa593827d2a7566b5862dee72e4.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv888.live/truc-tiep/anyang-kgc-vs-lg-sakers-luc-1700-ngay-29-12-2026-vrqw9s9d4mdt47n": {
-      "match_url": "https://colatv888.live/truc-tiep/anyang-kgc-vs-lg-sakers-luc-1700-ngay-29-12-2026-vrqw9s9d4mdt47n",
-      "name": "Anyang Kgc vs Lg Sakers",
-      "home_name": "Anyang Kgc",
-      "away_name": "Lg Sakers",
-      "date": "29/12/2026",
-      "time": "17:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/b3a61f88692a8a3836f3b93ba65b98da.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    }
-  },
+  "matches": {},
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
