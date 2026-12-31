@@ -1,6 +1,6 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2026-12-31T05:30:25.233237+07:00",
+  "generated_at_vietnam": "2026-12-31T10:00:47.494317+07:00",
   "summary": {
     "discovered_match_pages": 6,
     "metadata_pages_read": 6,
@@ -11,26 +11,42 @@
   "discovery": {
     "start_url": "https://colatv77.live/",
     "match_urls": [
-      "https://colatv999.live/truc-tiep/detroit-pistons-vs-new-orleans-pelicans-luc-0700-ngay-31-12-2026-ndqmrs3e80nirkv",
+      "https://colatv999.live/truc-tiep/golden-state-warriors-vs-houston-rockets-luc-1000-ngay-31-12-2026-xvkjvszwnlei8k9",
+      "https://colatv999.live/truc-tiep/cartagines-vs-clb-deportivo-saprissa-luc-0900-ngay-31-12-2026-m2q15i8g5vgue76",
       "https://colatv999.live/truc-tiep/toronto-raptors-vs-washington-wizards-luc-0730-ngay-31-12-2026-j374ws9g3zmtgko",
       "https://colatv999.live/truc-tiep/chicago-bulls-vs-doi-bong-ro-boston-celtics-luc-0800-ngay-31-12-2026-g676jslzrejfokr",
       "https://colatv999.live/truc-tiep/phoenix-suns-vs-philadelphia-76ers-luc-0900-ngay-31-12-2026-ezk90sp2gl2t1kn",
-      "https://colatv999.live/truc-tiep/utah-jazz-vs-new-york-knicks-luc-0900-ngay-31-12-2026-l6kersm26vohvq5",
-      "https://colatv999.live/truc-tiep/cartagines-vs-clb-deportivo-saprissa-luc-0900-ngay-31-12-2026-m2q15i8g5vgue76"
+      "https://colatv999.live/truc-tiep/utah-jazz-vs-new-york-knicks-luc-0900-ngay-31-12-2026-l6kersm26vohvq5"
     ],
     "errors": {}
   },
   "matches": {
-    "https://colatv999.live/truc-tiep/detroit-pistons-vs-new-orleans-pelicans-luc-0700-ngay-31-12-2026-ndqmrs3e80nirkv": {
-      "match_url": "https://colatv999.live/truc-tiep/detroit-pistons-vs-new-orleans-pelicans-luc-0700-ngay-31-12-2026-ndqmrs3e80nirkv",
-      "name": "Detroit Pistons vs New Orleans Pelicans",
-      "home_name": "Detroit Pistons",
-      "away_name": "New Orleans Pelicans",
+    "https://colatv999.live/truc-tiep/golden-state-warriors-vs-houston-rockets-luc-1000-ngay-31-12-2026-xvkjvszwnlei8k9": {
+      "match_url": "https://colatv999.live/truc-tiep/golden-state-warriors-vs-houston-rockets-luc-1000-ngay-31-12-2026-xvkjvszwnlei8k9",
+      "name": "Golden State Warriors vs Houston Rockets",
+      "home_name": "Golden State Warriors",
+      "away_name": "Houston Rockets",
       "date": "31/12/2026",
-      "time": "07:00",
+      "time": "10:00",
       "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/3f82122a48e98eaccc5e71307eba801a.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
+      "home_logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
+      "away_logo": "https://img.cltvap.cc/basketball/team/bcfe797437f18526ff4e62177021f638.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/cartagines-vs-clb-deportivo-saprissa-luc-0900-ngay-31-12-2026-m2q15i8g5vgue76": {
+      "match_url": "https://colatv999.live/truc-tiep/cartagines-vs-clb-deportivo-saprissa-luc-0900-ngay-31-12-2026-m2q15i8g5vgue76",
+      "name": "Cartagines vs Clb Deportivo Saprissa",
+      "home_name": "Cartagines",
+      "away_name": "Clb Deportivo Saprissa",
+      "date": "31/12/2026",
+      "time": "09:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/9d9f49c182f05d684f38fbb480eba34b.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
@@ -95,22 +111,6 @@
       "league": "",
       "home_logo": "https://img.cltvap.cc/basketball/team/8c88df221129169246c5b8a82955fa34.png!w80",
       "away_logo": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv999.live/truc-tiep/cartagines-vs-clb-deportivo-saprissa-luc-0900-ngay-31-12-2026-m2q15i8g5vgue76": {
-      "match_url": "https://colatv999.live/truc-tiep/cartagines-vs-clb-deportivo-saprissa-luc-0900-ngay-31-12-2026-m2q15i8g5vgue76",
-      "name": "Cartagines vs Clb Deportivo Saprissa",
-      "home_name": "Cartagines",
-      "away_name": "Clb Deportivo Saprissa",
-      "date": "31/12/2026",
-      "time": "09:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/9d9f49c182f05d684f38fbb480eba34b.png!w80",
       "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
       "extraction_notes": [
         "Ngày giờ ưu tiên lấy từ slug URL.",
