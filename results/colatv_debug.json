@@ -1,19 +1,123 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2027-01-01T13:37:21.703540+07:00",
+  "generated_at_vietnam": "2027-01-01T22:23:00.862766+07:00",
   "summary": {
-    "discovered_match_pages": 0,
-    "metadata_pages_read": 0,
+    "discovered_match_pages": 6,
+    "metadata_pages_read": 6,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [],
+    "match_urls": [
+      "https://colatv999.live/truc-tiep/southampton-vs-clb-cardiff-city-luc-2200-ngay-01-01-2027-g6763i58w43to7r",
+      "https://colatv999.live/truc-tiep/cau-lac-bo-bong-da-bristol-city-vs-west-ham-united-luc-2200-ngay-01-01-2027-69759ig4v83sgk2",
+      "https://colatv999.live/truc-tiep/west-bromwich-vs-clb-stoke-city-luc-2200-ngay-01-01-2027-j374oi0mevnsgqo",
+      "https://colatv999.live/truc-tiep/clb-middlesbrough-vs-clb-preston-north-end-luc-2200-ngay-01-01-2027-jek33i8w9yoa9ko",
+      "https://colatv999.live/truc-tiep/neom-sports-club-vs-al-ahli-sc-luc-2100-ngay-01-01-2027-527r3i4dx4da47e",
+      "https://colatv999.live/truc-tiep/ghaz-al-shamal-vs-diala-luc-2030-ngay-01-01-2027-o07dni5x44jhmkn"
+    ],
     "errors": {}
   },
-  "matches": {},
+  "matches": {
+    "https://colatv999.live/truc-tiep/southampton-vs-clb-cardiff-city-luc-2200-ngay-01-01-2027-g6763i58w43to7r": {
+      "match_url": "https://colatv999.live/truc-tiep/southampton-vs-clb-cardiff-city-luc-2200-ngay-01-01-2027-g6763i58w43to7r",
+      "name": "Southampton vs Clb Cardiff City",
+      "home_name": "Southampton",
+      "away_name": "Clb Cardiff City",
+      "date": "01/01/2027",
+      "time": "22:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/4623d3fa1cda20d1f289dce9dc803527.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/96e93477bd9f240151e87ec723cdf945.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/cau-lac-bo-bong-da-bristol-city-vs-west-ham-united-luc-2200-ngay-01-01-2027-69759ig4v83sgk2": {
+      "match_url": "https://colatv999.live/truc-tiep/cau-lac-bo-bong-da-bristol-city-vs-west-ham-united-luc-2200-ngay-01-01-2027-69759ig4v83sgk2",
+      "name": "Cau Lac Bo Bong Da Bristol City vs West Ham United",
+      "home_name": "Cau Lac Bo Bong Da Bristol City",
+      "away_name": "West Ham United",
+      "date": "01/01/2027",
+      "time": "22:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/e76b7c07aa13158e4041c101a87578dc.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/d71ebda5c7fbca9093a1c2978c46f619.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/west-bromwich-vs-clb-stoke-city-luc-2200-ngay-01-01-2027-j374oi0mevnsgqo": {
+      "match_url": "https://colatv999.live/truc-tiep/west-bromwich-vs-clb-stoke-city-luc-2200-ngay-01-01-2027-j374oi0mevnsgqo",
+      "name": "West Bromwich vs Clb Stoke City",
+      "home_name": "West Bromwich",
+      "away_name": "Clb Stoke City",
+      "date": "01/01/2027",
+      "time": "22:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/8663a7bedcf20394242d069637e67219.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/6a4f2c8cdb5a0e6516d7dea8e17f320b.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/clb-middlesbrough-vs-clb-preston-north-end-luc-2200-ngay-01-01-2027-jek33i8w9yoa9ko": {
+      "match_url": "https://colatv999.live/truc-tiep/clb-middlesbrough-vs-clb-preston-north-end-luc-2200-ngay-01-01-2027-jek33i8w9yoa9ko",
+      "name": "Clb Middlesbrough vs Clb Preston North End",
+      "home_name": "Clb Middlesbrough",
+      "away_name": "Clb Preston North End",
+      "date": "01/01/2027",
+      "time": "22:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/f08f87259dc2abc1449b67081e8b7f83.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/dbad1348304545f3d121cfd3e59395ab.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/neom-sports-club-vs-al-ahli-sc-luc-2100-ngay-01-01-2027-527r3i4dx4da47e": {
+      "match_url": "https://colatv999.live/truc-tiep/neom-sports-club-vs-al-ahli-sc-luc-2100-ngay-01-01-2027-527r3i4dx4da47e",
+      "name": "Neom Sports Club vs Al Ahli Sc",
+      "home_name": "Neom Sports Club",
+      "away_name": "Al Ahli Sc",
+      "date": "01/01/2027",
+      "time": "21:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/e5516d35314acec9169f33834a199842.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/ghaz-al-shamal-vs-diala-luc-2030-ngay-01-01-2027-o07dni5x44jhmkn": {
+      "match_url": "https://colatv999.live/truc-tiep/ghaz-al-shamal-vs-diala-luc-2030-ngay-01-01-2027-o07dni5x44jhmkn",
+      "name": "Ghaz Al Shamal vs Diala",
+      "home_name": "Ghaz Al Shamal",
+      "away_name": "Diala",
+      "date": "01/01/2027",
+      "time": "20:30",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/1ae9f165a8fa40723f6524dd0e5de714.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/05ce982936c5a35670f6821d973dc95c.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    }
+  },
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
