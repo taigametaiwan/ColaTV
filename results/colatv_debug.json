@@ -1,123 +1,19 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2027-01-01T06:52:53.881341+07:00",
+  "generated_at_vietnam": "2027-01-01T13:37:21.703540+07:00",
   "summary": {
-    "discovered_match_pages": 6,
-    "metadata_pages_read": 6,
+    "discovered_match_pages": 0,
+    "metadata_pages_read": 0,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [
-      "https://colatv999.live/truc-tiep/sacramento-kings-vs-brooklyn-nets-luc-0600-ngay-01-01-2027-jr7o9s3g12dug70",
-      "https://colatv999.live/truc-tiep/new-orleans-pelicans-vs-los-angeles-lakers-luc-0800-ngay-01-01-2027-9gkl6s6xrvnumkx",
-      "https://colatv999.live/truc-tiep/oklahoma-city-thunder-vs-miami-heat-luc-0800-ngay-01-01-2027-ndkzysnpjrrux73",
-      "https://colatv999.live/truc-tiep/phoenix-suns-vs-new-york-knicks-luc-0900-ngay-01-01-2027-527rjswdlpma4ke",
-      "https://colatv999.live/truc-tiep/auckland-fc-vs-clb-adelaide-united-luc-1100-ngay-01-01-2027-xvkjoi8w9zga879",
-      "https://colatv999.live/truc-tiep/kashima-antlers-vs-gamba-osaka-luc-1145-ngay-01-01-2027-ndkz6i29xyjfxq3"
-    ],
+    "match_urls": [],
     "errors": {}
   },
-  "matches": {
-    "https://colatv999.live/truc-tiep/sacramento-kings-vs-brooklyn-nets-luc-0600-ngay-01-01-2027-jr7o9s3g12dug70": {
-      "match_url": "https://colatv999.live/truc-tiep/sacramento-kings-vs-brooklyn-nets-luc-0600-ngay-01-01-2027-jr7o9s3g12dug70",
-      "name": "Sacramento Kings vs Brooklyn Nets",
-      "home_name": "Sacramento Kings",
-      "away_name": "Brooklyn Nets",
-      "date": "01/01/2027",
-      "time": "06:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/1fc010aba7ac510b5364e5f76ca4f060.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/4150a647c6e381a69980e98bb86582a5.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv999.live/truc-tiep/new-orleans-pelicans-vs-los-angeles-lakers-luc-0800-ngay-01-01-2027-9gkl6s6xrvnumkx": {
-      "match_url": "https://colatv999.live/truc-tiep/new-orleans-pelicans-vs-los-angeles-lakers-luc-0800-ngay-01-01-2027-9gkl6s6xrvnumkx",
-      "name": "New Orleans Pelicans vs Los Angeles Lakers",
-      "home_name": "New Orleans Pelicans",
-      "away_name": "Los Angeles Lakers",
-      "date": "01/01/2027",
-      "time": "08:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv999.live/truc-tiep/oklahoma-city-thunder-vs-miami-heat-luc-0800-ngay-01-01-2027-ndkzysnpjrrux73": {
-      "match_url": "https://colatv999.live/truc-tiep/oklahoma-city-thunder-vs-miami-heat-luc-0800-ngay-01-01-2027-ndkzysnpjrrux73",
-      "name": "Oklahoma City Thunder vs Miami Heat",
-      "home_name": "Oklahoma City Thunder",
-      "away_name": "Miami Heat",
-      "date": "01/01/2027",
-      "time": "08:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/319e03be75fee4098a83b1d0e01940b7.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv999.live/truc-tiep/phoenix-suns-vs-new-york-knicks-luc-0900-ngay-01-01-2027-527rjswdlpma4ke": {
-      "match_url": "https://colatv999.live/truc-tiep/phoenix-suns-vs-new-york-knicks-luc-0900-ngay-01-01-2027-527rjswdlpma4ke",
-      "name": "Phoenix Suns vs New York Knicks",
-      "home_name": "Phoenix Suns",
-      "away_name": "New York Knicks",
-      "date": "01/01/2027",
-      "time": "09:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png!w80",
-      "away_logo": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv999.live/truc-tiep/auckland-fc-vs-clb-adelaide-united-luc-1100-ngay-01-01-2027-xvkjoi8w9zga879": {
-      "match_url": "https://colatv999.live/truc-tiep/auckland-fc-vs-clb-adelaide-united-luc-1100-ngay-01-01-2027-xvkjoi8w9zga879",
-      "name": "Auckland Fc vs Clb Adelaide United",
-      "home_name": "Auckland Fc",
-      "away_name": "Clb Adelaide United",
-      "date": "01/01/2027",
-      "time": "11:00",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/1d4c98a8072a4c3c0efc42a790d9c8cb.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/e5f515e5720cd281a1a53ce2950992b1.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    },
-    "https://colatv999.live/truc-tiep/kashima-antlers-vs-gamba-osaka-luc-1145-ngay-01-01-2027-ndkz6i29xyjfxq3": {
-      "match_url": "https://colatv999.live/truc-tiep/kashima-antlers-vs-gamba-osaka-luc-1145-ngay-01-01-2027-ndkz6i29xyjfxq3",
-      "name": "Kashima Antlers vs Gamba Osaka",
-      "home_name": "Kashima Antlers",
-      "away_name": "Gamba Osaka",
-      "date": "01/01/2027",
-      "time": "11:45",
-      "league": "",
-      "home_logo": "https://img.cltvap.cc/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png!w80",
-      "away_logo": "https://img.cltvap.cc/football/team/91008a96b5de8c75376d17057f89890e.png!w80",
-      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
-      "extraction_notes": [
-        "Ngày giờ ưu tiên lấy từ slug URL.",
-        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
-      ]
-    }
-  },
+  "matches": {},
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
