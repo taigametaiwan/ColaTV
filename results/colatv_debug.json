@@ -1,19 +1,123 @@
 {
   "version": "0.1.0-COLATV-METADATA-AUTHORIZED-PLAYLIST",
-  "generated_at_vietnam": "2027-01-02T09:38:39.012477+07:00",
+  "generated_at_vietnam": "2027-01-02T17:11:23.775269+07:00",
   "summary": {
-    "discovered_match_pages": 0,
-    "metadata_pages_read": 0,
+    "discovered_match_pages": 6,
+    "metadata_pages_read": 6,
     "authorized_stream_rows": 0,
     "playlist_entries": 0,
     "verified_ok": 0
   },
   "discovery": {
     "start_url": "https://colatv77.live/",
-    "match_urls": [],
+    "match_urls": [
+      "https://colatv999.live/truc-tiep/sydney-fc-vs-clb-brisbane-roar-luc-1540-ngay-02-01-2027-jek33i8468of9ko",
+      "https://colatv999.live/truc-tiep/shan-united-vs-yangon-city-luc-1530-ngay-02-01-2027-oj7x9im6yyga47g",
+      "https://colatv999.live/truc-tiep/adelaide-36ers-vs-south-east-melbourne-luc-1530-ngay-02-01-2027-m2q19srloldcek6",
+      "https://colatv999.live/truc-tiep/hantharwady-utd-vs-fc-dagon-star-luc-1600-ngay-02-01-2027-zrkn6i19dd6hwql",
+      "https://colatv999.live/truc-tiep/lecce-u19-vs-empoli-u19-luc-1700-ngay-02-01-2027-527r3i4zrlpc47e",
+      "https://colatv999.live/truc-tiep/juventus-u19-vs-bologna-u19-luc-1700-ngay-02-01-2027-ndkz6i30djxhxq3"
+    ],
     "errors": {}
   },
-  "matches": {},
+  "matches": {
+    "https://colatv999.live/truc-tiep/sydney-fc-vs-clb-brisbane-roar-luc-1540-ngay-02-01-2027-jek33i8468of9ko": {
+      "match_url": "https://colatv999.live/truc-tiep/sydney-fc-vs-clb-brisbane-roar-luc-1540-ngay-02-01-2027-jek33i8468of9ko",
+      "name": "Sydney Fc vs Clb Brisbane Roar",
+      "home_name": "Sydney Fc",
+      "away_name": "Clb Brisbane Roar",
+      "date": "02/01/2027",
+      "time": "15:40",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/c834bd71b717263c6b93a5b5c1bf1ec7.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/a6bdb997f37f85a411b14348fb35c2ee.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/shan-united-vs-yangon-city-luc-1530-ngay-02-01-2027-oj7x9im6yyga47g": {
+      "match_url": "https://colatv999.live/truc-tiep/shan-united-vs-yangon-city-luc-1530-ngay-02-01-2027-oj7x9im6yyga47g",
+      "name": "Shan United vs Yangon City",
+      "home_name": "Shan United",
+      "away_name": "Yangon City",
+      "date": "02/01/2027",
+      "time": "15:30",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/81591ca25d2179a9877ec9c24bbe59e3.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/e3aa1e866aaf5bc2f114c62941731b52.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/adelaide-36ers-vs-south-east-melbourne-luc-1530-ngay-02-01-2027-m2q19srloldcek6": {
+      "match_url": "https://colatv999.live/truc-tiep/adelaide-36ers-vs-south-east-melbourne-luc-1530-ngay-02-01-2027-m2q19srloldcek6",
+      "name": "Adelaide 36Ers vs South East Melbourne",
+      "home_name": "Adelaide 36Ers",
+      "away_name": "South East Melbourne",
+      "date": "02/01/2027",
+      "time": "15:30",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/basketball/team/af9d0a8374fb9658485eadbe1e224f4c.png!w80",
+      "away_logo": "https://img.cltvap.cc/basketball/team/fb957ad093d309e8c337aeb83ebe7857.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/hantharwady-utd-vs-fc-dagon-star-luc-1600-ngay-02-01-2027-zrkn6i19dd6hwql": {
+      "match_url": "https://colatv999.live/truc-tiep/hantharwady-utd-vs-fc-dagon-star-luc-1600-ngay-02-01-2027-zrkn6i19dd6hwql",
+      "name": "Hantharwady Utd vs Fc Dagon Star",
+      "home_name": "Hantharwady Utd",
+      "away_name": "Fc Dagon Star",
+      "date": "02/01/2027",
+      "time": "16:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/d6a96f7603b190bb46e2de96cf41d9a0.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/6fcaab610a987b2cabcbbc43d70a795f.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/lecce-u19-vs-empoli-u19-luc-1700-ngay-02-01-2027-527r3i4zrlpc47e": {
+      "match_url": "https://colatv999.live/truc-tiep/lecce-u19-vs-empoli-u19-luc-1700-ngay-02-01-2027-527r3i4zrlpc47e",
+      "name": "Lecce U19 vs Empoli U19",
+      "home_name": "Lecce U19",
+      "away_name": "Empoli U19",
+      "date": "02/01/2027",
+      "time": "17:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/111187735403171f460903cb8cd42bcf.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/ba333b6635e4a6683a519fffe65b6f12.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    },
+    "https://colatv999.live/truc-tiep/juventus-u19-vs-bologna-u19-luc-1700-ngay-02-01-2027-ndkz6i30djxhxq3": {
+      "match_url": "https://colatv999.live/truc-tiep/juventus-u19-vs-bologna-u19-luc-1700-ngay-02-01-2027-ndkz6i30djxhxq3",
+      "name": "Juventus U19 vs Bologna U19",
+      "home_name": "Juventus U19",
+      "away_name": "Bologna U19",
+      "date": "02/01/2027",
+      "time": "17:00",
+      "league": "",
+      "home_logo": "https://img.cltvap.cc/football/team/df779a10612c24a6fcd4885ba3767f7e.png!w80",
+      "away_logo": "https://img.cltvap.cc/football/team/3382469846f4403e21bd1150b2623a0e.png!w80",
+      "page_title": "Cola TV - Trực Tiếp Bóng đá Miễn Phí, Xem ColaTV TTBD HD",
+      "extraction_notes": [
+        "Ngày giờ ưu tiên lấy từ slug URL.",
+        "Logo đội được chấm điểm theo tên đội, alt/title, class và kích thước ảnh."
+      ]
+    }
+  },
   "authorized_streams": [],
   "verification": {},
   "notice": "Công cụ chỉ ghép URL phát trong authorized_streams.json. Nó không bắt request Network, giải mã player hoặc tự trích xuất URL phát từ website."
